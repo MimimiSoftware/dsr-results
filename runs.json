@@ -1,0 +1,170 @@
+[
+  {
+    "dataset": "ICEWS14",
+    "backbone": "TeRDy",
+    "seed": 0,
+    "ranks": "results/local/clean/ICEWS14_TeRDy_test_ranks.npz",
+    "run": "results/local/clean/ICEWS14_TeRDy_test.json"
+  },
+  {
+    "dataset": "ICEWS14",
+    "backbone": "TeRDy",
+    "seed": 1,
+    "ranks": "results/local/clean/ICEWS14_TeRDy_s1_test_ranks.npz",
+    "run": "results/local/clean/ICEWS14_TeRDy_s1_test.json"
+  },
+  {
+    "dataset": "ICEWS14",
+    "backbone": "TeRDy",
+    "seed": 2,
+    "ranks": "results/local/clean/ICEWS14_TeRDy_s2_test_ranks.npz",
+    "run": "results/local/clean/ICEWS14_TeRDy_s2_test.json"
+  },
+  {
+    "dataset": "ICEWS14",
+    "backbone": "TCompoundE",
+    "seed": 0,
+    "ranks": "results/local/tce_paper/ICEWS14_s0_test_ranks.npz",
+    "run": "results/local/tce_paper/ICEWS14_s0_test.json"
+  },
+  {
+    "dataset": "ICEWS14",
+    "backbone": "TCompoundE",
+    "seed": 1,
+    "ranks": "results/local/tce_paper/ICEWS14_s1_test_ranks.npz",
+    "run": "results/local/tce_paper/ICEWS14_s1_test.json"
+  },
+  {
+    "dataset": "ICEWS14",
+    "backbone": "TCompoundE",
+    "seed": 2,
+    "ranks": "results/local/tce_paper/ICEWS14_s2_test_ranks.npz",
+    "run": "results/local/tce_paper/ICEWS14_s2_test.json"
+  },
+  {
+    "dataset": "ICEWS05-15",
+    "backbone": "TeRDy",
+    "seed": 0,
+    "ranks": "results/local/clean/ICEWS05-15_TeRDy_test_ranks.npz",
+    "run": "results/local/clean/ICEWS05-15_TeRDy_test.json"
+  },
+  {
+    "dataset": "ICEWS05-15",
+    "backbone": "TeRDy",
+    "seed": 1,
+    "ranks": "results/local/clean/ICEWS05-15_TeRDy_s1_test_ranks.npz",
+    "run": "results/local/clean/ICEWS05-15_TeRDy_s1_test.json"
+  },
+  {
+    "dataset": "ICEWS05-15",
+    "backbone": "TeRDy",
+    "seed": 2,
+    "ranks": "results/local/clean/ICEWS05-15_TeRDy_s2_test_ranks.npz",
+    "run": "results/local/clean/ICEWS05-15_TeRDy_s2_test.json"
+  },
+  {
+    "dataset": "ICEWS05-15",
+    "backbone": "TCompoundE",
+    "seed": 0,
+    "ranks": "results/local/tce_paper/ICEWS05-15_s0_test_ranks.npz",
+    "run": "results/local/tce_paper/ICEWS05-15_s0_test.json"
+  },
+  {
+    "dataset": "ICEWS05-15",
+    "backbone": "TCompoundE",
+    "seed": 1,
+    "ranks": "results/local/tce_paper/ICEWS05-15_s1_test_ranks.npz",
+    "run": "results/local/tce_paper/ICEWS05-15_s1_test.json"
+  },
+  {
+    "dataset": "ICEWS05-15",
+    "backbone": "TCompoundE",
+    "seed": 2,
+    "ranks": "results/local/tce_paper/ICEWS05-15_s2_test_ranks.npz",
+    "run": "results/local/tce_paper/ICEWS05-15_s2_test.json"
+  },
+  {
+    "dataset": "GDELT_DCLEAN",
+    "backbone": "TeRDy",
+    "seed": 0,
+    "ranks": "results/local/dclean_full/TeRDy_test_ranks.npz",
+    "run": "results/local/dclean_full/TeRDy_test.json"
+  },
+  {
+    "dataset": "GDELT_DCLEAN",
+    "backbone": "TeRDy",
+    "seed": 1,
+    "ranks": "results/local/dclean_full/TeRDy_s1_test_ranks.npz",
+    "run": "results/local/dclean_full/TeRDy_s1_test.json"
+  },
+  {
+    "dataset": "GDELT_DCLEAN",
+    "backbone": "TeRDy",
+    "seed": 2,
+    "ranks": "results/local/dclean_full/TeRDy_s2_test_ranks.npz",
+    "run": "results/local/dclean_full/TeRDy_s2_test.json"
+  },
+  {
+    "dataset": "GDELT_DCLEAN",
+    "backbone": "TCompoundE",
+    "seed": 0,
+    "ranks": "results/local/tce_paper/GDELT_DCLEAN_s0_test_ranks.npz",
+    "run": "results/local/tce_paper/GDELT_DCLEAN_s0_test.json"
+  },
+  {
+    "dataset": "GDELT_DCLEAN",
+    "backbone": "TCompoundE",
+    "seed": 1,
+    "ranks": "results/local/tce_paper/GDELT_DCLEAN_s1_test_ranks.npz",
+    "run": "results/local/tce_paper/GDELT_DCLEAN_s1_test.json"
+  },
+  {
+    "dataset": "GDELT_DCLEAN",
+    "backbone": "TCompoundE",
+    "seed": 2,
+    "ranks": "results/local/tce_paper/GDELT_DCLEAN_s2_test_ranks.npz",
+    "run": "results/local/tce_paper/GDELT_DCLEAN_s2_test.json"
+  },
+  {
+    "dataset": "GDELT_PUB",
+    "backbone": "TeRDy",
+    "seed": 0,
+    "ranks": "results/local/gfull_s0_test_ranks.npz",
+    "run": "results/local/gfull_s0_test.json"
+  },
+  {
+    "dataset": "GDELT_PUB",
+    "backbone": "TeRDy",
+    "seed": 1,
+    "ranks": "results/local/gfull_s1_test_ranks.npz",
+    "run": "results/local/gfull_s1_test.json"
+  },
+  {
+    "dataset": "GDELT_PUB",
+    "backbone": "TeRDy",
+    "seed": 2,
+    "ranks": "results/local/gfull_s2_test_ranks.npz",
+    "run": "results/local/gfull_s2_test.json"
+  },
+  {
+    "dataset": "GDELT_PUB",
+    "backbone": "TCompoundE",
+    "seed": 0,
+    "ranks": "results/local/tce_paper/GDELT_PUB_s0_test_ranks.npz",
+    "run": "results/local/tce_paper/GDELT_PUB_s0_test.json"
+  },
+  {
+    "dataset": "GDELT_PUB",
+    "backbone": "TCompoundE",
+    "seed": 1,
+    "ranks": "results/local/tce_paper/GDELT_PUB_s1_test_ranks.npz",
+    "run": "results/local/tce_paper/GDELT_PUB_s1_test.json"
+  },
+  {
+    "dataset": "GDELT_PUB",
+    "backbone": "TCompoundE",
+    "seed": 2,
+    "ranks": "results/local/tce_paper/GDELT_PUB_s2_test_ranks.npz",
+    "run": "results/local/tce_paper/GDELT_PUB_s2_test.json"
+  }
+]

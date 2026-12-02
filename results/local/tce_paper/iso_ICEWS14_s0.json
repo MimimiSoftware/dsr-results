@@ -1,0 +1,48 @@
+{
+ "label": "iso_ICEWS14_s0",
+ "dataset": "ICEWS14",
+ "split": "test",
+ "backbone": "TCompoundE",
+ "rank": 6000,
+ "n_q": 17926,
+ "q_stride": 1,
+ "run": "runs/tcompounde_paper_ICEWS14_seed0",
+ "protocol": {
+  "filter": "test_filter.pickle via tkg_knn.filtered_ranks, both directions",
+  "v1": "rng(0) permutation of facts, first n//2 (V1), duplicated rhs/lhs",
+  "selection": "per-arm argmax of V1 MRR; TEST re-uses the frozen pick",
+  "cp_tau": 30.0,
+  "cp_beta": 64.0,
+  "cp_mode": "std",
+  "cp_norm": "rowsum",
+  "shuffle_values": false
+ },
+ "base": {
+  "all": 0.6428958140778415,
+  "v1": 0.6454713048943777,
+  "v2": 0.6403208978911171
+ },
+ "arms": {
+  "both": [
+   {
+    "k": 256,
+    "tau": 0.05,
+    "g1": 0.0,
+    "g2": 0.3,
+    "all": 0.6486855747558707,
+    "v1": 0.6512689066802494,
+    "v2": 0.6461028192107702
+   }
+  ]
+ },
+ "picks": {
+  "both": {
+   "k": 256,
+   "tau": 0.05,
+   "g1": 0.0,
+   "g2": 0.3,
+   "v1": 0.6512689066802494,
+   "all": 0.6486855747558707
+  }
+ }
+}

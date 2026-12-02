@@ -1,0 +1,48 @@
+{
+ "label": "GDELT_taucp30",
+ "dataset": "GDELT",
+ "split": "test",
+ "backbone": "TCompoundE",
+ "rank": 6000,
+ "n_q": 31546,
+ "q_stride": 16,
+ "run": "runs/tcompounde_paper_GDELTdclean_seed0",
+ "protocol": {
+  "filter": "test_filter.pickle via tkg_knn.filtered_ranks, both directions",
+  "v1": "rng(0) permutation of facts, first n//2 (V1), duplicated rhs/lhs",
+  "selection": "per-arm argmax of V1 MRR; TEST re-uses the frozen pick",
+  "cp_tau": 30.0,
+  "cp_beta": 64.0,
+  "cp_mode": "std",
+  "cp_norm": "rowsum",
+  "shuffle_values": false
+ },
+ "base": {
+  "all": 0.28314960435507036,
+  "v1": 0.2850242795283276,
+  "v2": 0.28127516687360626
+ },
+ "arms": {
+  "both": [
+   {
+    "k": 512,
+    "tau": 0.05,
+    "g1": 5.0,
+    "g2": 3.0,
+    "all": 0.4053472739207253,
+    "v1": 0.4046607815961253,
+    "v2": 0.40603367920433064
+   }
+  ]
+ },
+ "picks": {
+  "both": {
+   "k": 512,
+   "tau": 0.05,
+   "g1": 5.0,
+   "g2": 3.0,
+   "v1": 0.4046607815961253,
+   "all": 0.4053472739207253
+  }
+ }
+}

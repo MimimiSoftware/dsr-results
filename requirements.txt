@@ -1,0 +1,5 @@
+# Runtime requirements for the reproduction package.
+# Verified with torch 2.6.0+cu126 (RTX 4060 8 GB) and 2.9.1+cu128 (RTX 3090 24 GB).
+numpy>=1.24
+torch>=2.1
+matplotlib>=3.6      # only needed for scripts/make_method_figure.py and fig_gain_vs_backbone_dsr.py
