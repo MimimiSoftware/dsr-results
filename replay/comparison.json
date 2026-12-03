@@ -1,0 +1,44 @@
+{
+  "dataset": "ICEWS14",
+  "backbone": "TeRDy",
+  "seed": 0,
+  "queries": 17926,
+  "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "torch": "2.7.1+cu118",
+  "numpy": "2.4.6",
+  "checkpoint_sha256": "fb4b06ca82b00d3abbe21aa0d3a50b04698355538d3902733532f5c09113f7ee",
+  "original": "results/local/clean/ICEWS14_TeRDy_test_ranks.npz",
+  "replay": "replay/icews14-terdy-s0-ranks.npz",
+  "arms": {
+    "base": {
+      "archive_mrr": 0.6465535993216507,
+      "replay_mrr": 0.6465535993259791,
+      "identical_ranks": 17919,
+      "difference": 4.328426506106098e-12
+    },
+    "cp": {
+      "archive_mrr": 0.6469990854573138,
+      "replay_mrr": 0.6469990854616423,
+      "identical_ranks": 17919,
+      "difference": 4.32853752840856e-12
+    },
+    "dr": {
+      "archive_mrr": 0.6503117169516296,
+      "replay_mrr": 0.6503117129153312,
+      "identical_ranks": 17918,
+      "difference": -4.036298406617789e-09
+    },
+    "both": {
+      "archive_mrr": 0.6510765028495967,
+      "replay_mrr": 0.6511043913279335,
+      "identical_ranks": 17917,
+      "difference": 2.7888478336790534e-05
+    },
+    "pure": {
+      "archive_mrr": 0.6281659132389472,
+      "replay_mrr": 0.6281659516641852,
+      "identical_ranks": 17918,
+      "difference": 3.8425237991468464e-08
+    }
+  }
+}

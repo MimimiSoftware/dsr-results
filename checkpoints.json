@@ -1,0 +1,170 @@
+{
+  "runs/TeRDy_GDELT_seed0": {
+    "checkpoint_sha256": "5ff41d80aaae5902713e282a8e2a93092636183b7e2c77028205e6391ea8038e",
+    "name": "TeRDy_GDELT_seed0.tar",
+    "sha256": "aa05a544de605c0c0bcc4bb2c0346b22c590da026d2f63f1d74d8412f25d21fd",
+    "size": 43499520,
+    "tag": "checkpoints-v1"
+  },
+  "runs/TeRDy_GDELT_seed1": {
+    "checkpoint_sha256": "a99d01305e0e128af2e7b44a00b32f2aa4eca8c5a584e3549549f98699428d24",
+    "name": "TeRDy_GDELT_seed1.tar",
+    "sha256": "85dad00f4cff8e4e706a20273bc6ab5e546f6b3d5a65a00a3877cb509838c135",
+    "size": 43499520,
+    "tag": "checkpoints-v1"
+  },
+  "runs/TeRDy_GDELT_seed2": {
+    "checkpoint_sha256": "adde585d5cd1a4c7dad919220345f9537808e593d7fd74b42e1a1b8ab8b544d5",
+    "name": "TeRDy_GDELT_seed2.tar",
+    "sha256": "9dd7f4eb501b4ba81602b74950a9bfb80cc6605a36478b5009a2c16ccf4747cc",
+    "size": 43499520,
+    "tag": "checkpoints-v1"
+  },
+  "runs/TeRDy_ICEWS05-15_seed0": {
+    "checkpoint_sha256": "074a88bacc3f9630bf4d3a09ae53b7b9e8a2f5a776aacfd531c27a36a4fe17f0",
+    "name": "TeRDy_ICEWS05-15_seed0.tar",
+    "sha256": "f6ec46e69402e5ef970996a6d6011318168a86443ca9127158c426281d7cec5d",
+    "size": 960460800,
+    "tag": "checkpoints-v1"
+  },
+  "runs/TeRDy_ICEWS05-15_seed1": {
+    "checkpoint_sha256": "8b8095c80af1a3e30860a5ebf7b46f41fa4387bba3c971bca55e723fcc6d51f7",
+    "name": "TeRDy_ICEWS05-15_seed1.tar",
+    "sha256": "4ed248445be81664a0af12f75ce9e86b34a206a3acda2e816fd5541cadb286f1",
+    "size": 960460800,
+    "tag": "checkpoints-v1"
+  },
+  "runs/TeRDy_ICEWS05-15_seed2": {
+    "checkpoint_sha256": "0a90f56f53624dacc3b98e306998e4169fe9f1439f7a3d49462f72a9d9533ea7",
+    "name": "TeRDy_ICEWS05-15_seed2.tar",
+    "sha256": "f551c5c0aa8b5a187fea8ab9ade80ee8417bca8be4ee826c14ee2c9ea82b6566",
+    "size": 960460800,
+    "tag": "checkpoints-v1"
+  },
+  "runs/TeRDy_ICEWS14_seed0": {
+    "checkpoint_sha256": "fb4b06ca82b00d3abbe21aa0d3a50b04698355538d3902733532f5c09113f7ee",
+    "name": "ckpt_TeRDy_ICEWS14_s0.tar.gz",
+    "sha256": "672a373c59aad5ba91c6f8c3b7d70c95aa2e4f87a03f2e1f949d7bf2c12c55d9",
+    "size": 358576891,
+    "tag": "inputs-v1"
+  },
+  "runs/TeRDy_ICEWS14_seed1": {
+    "checkpoint_sha256": "a49b3d87603faee3517d1a6932c182c2db4f69fff133a108b0b90f41a6d9ecf1",
+    "name": "TeRDy_ICEWS14_seed1.tar",
+    "sha256": "d773ceaa127de8c22d6886f5ca4f76364115614df69e7865bdcfc04804b668d4",
+    "size": 381757440,
+    "tag": "checkpoints-v1"
+  },
+  "runs/TeRDy_ICEWS14_seed2": {
+    "checkpoint_sha256": "43871273e03cb5ddf26ae7381dccdf611a562f1b37a82a5cfed4c684b131f7ac",
+    "name": "TeRDy_ICEWS14_seed2.tar",
+    "sha256": "49aaeb2a700954b56c94881313704b6fd2c5e422b7db1d26621e817b0fe6a41a",
+    "size": 381757440,
+    "tag": "checkpoints-v1"
+  },
+  "runs/tcompounde_paper_GDELTdclean_seed0": {
+    "checkpoint_sha256": "65b805dca2824b5b7e347ce4c74e88fa4c4749844e7047bc33054664a2498d7e",
+    "name": "tcompounde_paper_GDELTdclean_seed0.tar",
+    "sha256": "6c38301c106c5355dc462e536eec7452555395dc1fa0fb88104597f073fe658b",
+    "size": 43499520,
+    "tag": "checkpoints-v1"
+  },
+  "runs/tcompounde_paper_GDELTdclean_seed1": {
+    "checkpoint_sha256": "bfd4c3300db45dd3eaf454d63abda71ac704747d4c35dcadb974453f3de6e611",
+    "name": "tcompounde_paper_GDELTdclean_seed1.tar",
+    "sha256": "d1cb4da33d15ef2d9dd6966635f3b3fe78046b91a753dff8d09c2390c1c16e13",
+    "size": 43499520,
+    "tag": "checkpoints-v1"
+  },
+  "runs/tcompounde_paper_GDELTdclean_seed2": {
+    "checkpoint_sha256": "03a343352d10735ea1783c74d2c1219364ae465e1abdea4feccdb5c49433495c",
+    "name": "tcompounde_paper_GDELTdclean_seed2.tar",
+    "sha256": "5e9def7db3856f9d1b0ade11033f6b86231b87911e8f82a93675a0fe84df2098",
+    "size": 43499520,
+    "tag": "checkpoints-v1"
+  },
+  "runs/tcompounde_paper_GDELTpub_seed0": {
+    "checkpoint_sha256": "75e45edebd02b37683bed0621d9fb0d62577873c939cebe88989ccbcbfa1cc9e",
+    "name": "tcompounde_paper_GDELTpub_seed0.tar",
+    "sha256": "e0e6353714f6db0e8ba500a5deaf61c0ad2a365b6e52188d442966cda14facfd",
+    "size": 43499520,
+    "tag": "checkpoints-v1"
+  },
+  "runs/tcompounde_paper_GDELTpub_seed1": {
+    "checkpoint_sha256": "ff31cc1d9256227b3fec23cda481364bf094b5f0b03828099903a1b071e52d06",
+    "name": "tcompounde_paper_GDELTpub_seed1.tar",
+    "sha256": "2ba54b46f7ad2181bd218584eee5ba765da13497b42211ed9d04ee74fa780db6",
+    "size": 43499520,
+    "tag": "checkpoints-v1"
+  },
+  "runs/tcompounde_paper_GDELTpub_seed2": {
+    "checkpoint_sha256": "84158d269c197c41930b491a3321101d0f6a0f8264f1f002fabc1ad74a9d2d95",
+    "name": "tcompounde_paper_GDELTpub_seed2.tar",
+    "sha256": "ae4536f445a40d4db4ef5bd68c6a0739058caef7c1a41aa2fbb749495d3fa530",
+    "size": 43499520,
+    "tag": "checkpoints-v1"
+  },
+  "runs/tcompounde_paper_ICEWS05-15_seed0": {
+    "checkpoint_sha256": "e213b2b95d04d3f474d73e128fe9546205f841fd70f737d51b241e90a001f085",
+    "name": "tcompounde_paper_ICEWS05-15_seed0.tar",
+    "sha256": "66025e897329e06061ffc1216ccb1a1ed34c87fad5ecd907688a2ef41a99d603",
+    "size": 960460800,
+    "tag": "checkpoints-v1"
+  },
+  "runs/tcompounde_paper_ICEWS05-15_seed1": {
+    "checkpoint_sha256": "ea7f3b6c91cc96e1d77464afff9ff95e06729a99e427ee15e55de1b95d845710",
+    "name": "tcompounde_paper_ICEWS05-15_seed1.tar",
+    "sha256": "d3b21fb851912572a4c297af82e8178df7140c3776eed6be3760d6254de87087",
+    "size": 960460800,
+    "tag": "checkpoints-v1"
+  },
+  "runs/tcompounde_paper_ICEWS05-15_seed2": {
+    "checkpoint_sha256": "0c78fc635991bfa77fe390c36f2c208dde45e41c47ad08004a0ca64325794d97",
+    "name": "tcompounde_paper_ICEWS05-15_seed2.tar",
+    "sha256": "71d5a9859aa19fa9483bf660798b4c61788b9901406a64b5435471bda7be124e",
+    "size": 960460800,
+    "tag": "checkpoints-v1"
+  },
+  "runs/tcompounde_paper_ICEWS14_seed0": {
+    "checkpoint_sha256": "938bcaadb7ae4f7d1f7feeb2f6a33a6f0937826980c2cadff20b80eceb41b88b",
+    "name": "tcompounde_paper_ICEWS14_seed0.tar",
+    "sha256": "f55372e2e09a1ce5b79512ebf633651e84467af92e7de893a7cf0142e1c30ca8",
+    "size": 381757440,
+    "tag": "checkpoints-v1"
+  },
+  "runs/tcompounde_paper_ICEWS14_seed1": {
+    "checkpoint_sha256": "a81d03989edd80b4643041c004ba48c1f17d495ecc4d2f9c782d5299e350e6df",
+    "name": "tcompounde_paper_ICEWS14_seed1.tar",
+    "sha256": "b1011db767f748cc267b827def40792d2b412f3264d4a2d32397453c0a6fde5a",
+    "size": 381757440,
+    "tag": "checkpoints-v1"
+  },
+  "runs/tcompounde_paper_ICEWS14_seed2": {
+    "checkpoint_sha256": "43a01ca00f5d747699530937c7e4d73ec5affc9c7ed502a49090c659a8482521",
+    "name": "tcompounde_paper_ICEWS14_seed2.tar",
+    "sha256": "ccb9d0445a7d5fbd60dccb1e0963547c98102d4102deb03e5d98b58a4f950aec",
+    "size": 381757440,
+    "tag": "checkpoints-v1"
+  },
+  "runs/teRDy_GDELT_public_seed0": {
+    "checkpoint_sha256": "c48d94a276eed79025ecafc89845a4e7519c1ba98aa6c82dba8c402ed674a8ba",
+    "name": "teRDy_GDELT_public_seed0.tar",
+    "sha256": "c1cd210a041c6ac7dbdf34d704b80009c6a2dc6c546572f65720305020389fa5",
+    "size": 43499520,
+    "tag": "checkpoints-v1"
+  },
+  "runs/teRDy_GDELT_public_seed1": {
+    "checkpoint_sha256": "ee52e2339affb6955c207dc79b47f70862c13c234a90342a6c78c924e03418c1",
+    "name": "teRDy_GDELT_public_seed1.tar",
+    "sha256": "0097481a1b6e938685c018bd0ee32b1511b062ef6aee5d0b1fd0ec3d8b93ce4e",
+    "size": 43499520,
+    "tag": "checkpoints-v1"
+  },
+  "runs/teRDy_GDELT_public_seed2": {
+    "checkpoint_sha256": "f39e5df0f0f67f59833eea477e2b908cc73622564b085a3e6e096fa349bebdf0",
+    "name": "teRDy_GDELT_public_seed2.tar",
+    "sha256": "5aa39ddc58061162882cdeb9bb98e5ca47ed0a256897e4963e4497d567b372ac",
+    "size": 43499520,
+    "tag": "checkpoints-v1"
+  }
+}

@@ -1,0 +1,463 @@
+table,dataset,backbone,metric,paper,computed,status,sources
+1,ICEWS14,,Entities,7128,7128.0,match,facts/ICEWS14.npz
+1,ICEWS14,,Relations,230,230.0,match,facts/ICEWS14.npz
+1,ICEWS14,,Timestamps,365,365.0,match,facts/ICEWS14.npz
+1,ICEWS14,,Train,72826,72826.0,match,facts/ICEWS14.npz
+1,ICEWS14,,Valid,8941,8941.0,match,facts/ICEWS14.npz
+1,ICEWS14,,Test,8963,8963.0,match,facts/ICEWS14.npz
+1,ICEWS05-15,,Entities,10488,10488.0,match,facts/ICEWS05-15.npz
+1,ICEWS05-15,,Relations,251,251.0,match,facts/ICEWS05-15.npz
+1,ICEWS05-15,,Timestamps,4017,4017.0,match,facts/ICEWS05-15.npz
+1,ICEWS05-15,,Train,368962,368962.0,match,facts/ICEWS05-15.npz
+1,ICEWS05-15,,Valid,46275,46275.0,match,facts/ICEWS05-15.npz
+1,ICEWS05-15,,Test,46092,46092.0,match,facts/ICEWS05-15.npz
+1,GDELT_DCLEAN,,Entities,500,500.0,match,facts/GDELT_DCLEAN.npz
+1,GDELT_DCLEAN,,Relations,20,20.0,match,facts/GDELT_DCLEAN.npz
+1,GDELT_DCLEAN,,Timestamps,366,366.0,match,facts/GDELT_DCLEAN.npz
+1,GDELT_DCLEAN,,Train,2308165,2308165.0,match,facts/GDELT_DCLEAN.npz
+1,GDELT_DCLEAN,,Valid,247272,247272.0,match,facts/GDELT_DCLEAN.npz
+1,GDELT_DCLEAN,,Test,252359,252359.0,match,facts/GDELT_DCLEAN.npz
+1,GDELT_PUB,,Entities,500,500.0,match,facts/GDELT_PUB.npz
+1,GDELT_PUB,,Relations,20,20.0,match,facts/GDELT_PUB.npz
+1,GDELT_PUB,,Timestamps,366,366.0,match,facts/GDELT_PUB.npz
+1,GDELT_PUB,,Train,2735685,2735685.0,match,facts/GDELT_PUB.npz
+1,GDELT_PUB,,Valid,341961,341961.0,match,facts/GDELT_PUB.npz
+1,GDELT_PUB,,Test,341961,341961.0,match,facts/GDELT_PUB.npz
+3,ICEWS14,TeRDy,Queries,17926,17926.0,match,results/local/clean/ICEWS14_TeRDy_test_ranks.npz|results/local/clean/ICEWS14_TeRDy_s1_test_ranks.npz|results/local/clean/ICEWS14_TeRDy_s2_test_ranks.npz
+3,ICEWS14,TeRDy,Backbone,0.6465,0.6465469972765838,match,results/local/clean/ICEWS14_TeRDy_test_ranks.npz|results/local/clean/ICEWS14_TeRDy_s1_test_ranks.npz|results/local/clean/ICEWS14_TeRDy_s2_test_ranks.npz
+3,ICEWS14,TeRDy,+CP,0.6470,0.647018960506609,match,results/local/clean/ICEWS14_TeRDy_test_ranks.npz|results/local/clean/ICEWS14_TeRDy_s1_test_ranks.npz|results/local/clean/ICEWS14_TeRDy_s2_test_ranks.npz
+3,ICEWS14,TeRDy,+DR,0.6503,0.650330264322167,match,results/local/clean/ICEWS14_TeRDy_test_ranks.npz|results/local/clean/ICEWS14_TeRDy_s1_test_ranks.npz|results/local/clean/ICEWS14_TeRDy_s2_test_ranks.npz
+3,ICEWS14,TeRDy,DSR,0.6506,0.650619675298762,match,results/local/clean/ICEWS14_TeRDy_test_ranks.npz|results/local/clean/ICEWS14_TeRDy_s1_test_ranks.npz|results/local/clean/ICEWS14_TeRDy_s2_test_ranks.npz
+3,ICEWS14,TeRDy,Retrieval only,0.6287,0.6287037337463847,match,results/local/clean/ICEWS14_TeRDy_test_ranks.npz|results/local/clean/ICEWS14_TeRDy_s1_test_ranks.npz|results/local/clean/ICEWS14_TeRDy_s2_test_ranks.npz
+2,ICEWS14,TeRDy,MRR,0.651,0.650619675298762,match,results/local/clean/ICEWS14_TeRDy_test_ranks.npz|results/local/clean/ICEWS14_TeRDy_s1_test_ranks.npz|results/local/clean/ICEWS14_TeRDy_s2_test_ranks.npz
+2,ICEWS14,TeRDy,H@1,0.569,0.5688757484473205,match,results/local/clean/ICEWS14_TeRDy_test_ranks.npz|results/local/clean/ICEWS14_TeRDy_s1_test_ranks.npz|results/local/clean/ICEWS14_TeRDy_s2_test_ranks.npz
+2,ICEWS14,TeRDy,H@3,0.701,0.7006768567072038,match,results/local/clean/ICEWS14_TeRDy_test_ranks.npz|results/local/clean/ICEWS14_TeRDy_s1_test_ranks.npz|results/local/clean/ICEWS14_TeRDy_s2_test_ranks.npz
+2,ICEWS14,TeRDy,H@10,0.801,0.8012570195990927,match,results/local/clean/ICEWS14_TeRDy_test_ranks.npz|results/local/clean/ICEWS14_TeRDy_s1_test_ranks.npz|results/local/clean/ICEWS14_TeRDy_s2_test_ranks.npz
+4,ICEWS14,TeRDy,Backbone MRR,0.6465,0.6465469972765838,match,results/local/clean/ICEWS14_TeRDy_test_ranks.npz|results/local/clean/ICEWS14_TeRDy_s1_test_ranks.npz|results/local/clean/ICEWS14_TeRDy_s2_test_ranks.npz
+4,ICEWS14,TeRDy,Backbone H@1,0.5641,0.5640968425750307,match,results/local/clean/ICEWS14_TeRDy_test_ranks.npz|results/local/clean/ICEWS14_TeRDy_s1_test_ranks.npz|results/local/clean/ICEWS14_TeRDy_s2_test_ranks.npz
+4,ICEWS14,TeRDy,Backbone H@3,0.6963,0.6962512551601026,match,results/local/clean/ICEWS14_TeRDy_test_ranks.npz|results/local/clean/ICEWS14_TeRDy_s1_test_ranks.npz|results/local/clean/ICEWS14_TeRDy_s2_test_ranks.npz
+4,ICEWS14,TeRDy,Backbone H@10,0.7983,0.7982818252817138,match,results/local/clean/ICEWS14_TeRDy_test_ranks.npz|results/local/clean/ICEWS14_TeRDy_s1_test_ranks.npz|results/local/clean/ICEWS14_TeRDy_s2_test_ranks.npz
+4,ICEWS14,TeRDy,DSR MRR,0.6506,0.650619675298762,match,results/local/clean/ICEWS14_TeRDy_test_ranks.npz|results/local/clean/ICEWS14_TeRDy_s1_test_ranks.npz|results/local/clean/ICEWS14_TeRDy_s2_test_ranks.npz
+4,ICEWS14,TeRDy,DSR H@1,0.5689,0.5688757484473205,match,results/local/clean/ICEWS14_TeRDy_test_ranks.npz|results/local/clean/ICEWS14_TeRDy_s1_test_ranks.npz|results/local/clean/ICEWS14_TeRDy_s2_test_ranks.npz
+4,ICEWS14,TeRDy,DSR H@3,0.7007,0.7006768567072038,match,results/local/clean/ICEWS14_TeRDy_test_ranks.npz|results/local/clean/ICEWS14_TeRDy_s1_test_ranks.npz|results/local/clean/ICEWS14_TeRDy_s2_test_ranks.npz
+4,ICEWS14,TeRDy,DSR H@10,0.8013,0.8012570195990927,match,results/local/clean/ICEWS14_TeRDy_test_ranks.npz|results/local/clean/ICEWS14_TeRDy_s1_test_ranks.npz|results/local/clean/ICEWS14_TeRDy_s2_test_ranks.npz
+A1,ICEWS14,TeRDy,CP weight,0.005,0.005,match,results/local/clean/ICEWS14_TeRDy_valid.json|results/local/clean/ICEWS14_TeRDy_test_ranks.npz
+A1,ICEWS14,TeRDy,DR K,512,512.0,match,results/local/clean/ICEWS14_TeRDy_valid.json|results/local/clean/ICEWS14_TeRDy_test_ranks.npz
+A1,ICEWS14,TeRDy,DR tau,0.05,0.05,match,results/local/clean/ICEWS14_TeRDy_valid.json|results/local/clean/ICEWS14_TeRDy_test_ranks.npz
+A1,ICEWS14,TeRDy,DR weight,0.2,0.2,match,results/local/clean/ICEWS14_TeRDy_valid.json|results/local/clean/ICEWS14_TeRDy_test_ranks.npz
+A1,ICEWS14,TeRDy,Joint K,512,512.0,match,results/local/clean/ICEWS14_TeRDy_valid.json|results/local/clean/ICEWS14_TeRDy_test_ranks.npz
+A1,ICEWS14,TeRDy,Joint tau,0.05,0.05,match,results/local/clean/ICEWS14_TeRDy_valid.json|results/local/clean/ICEWS14_TeRDy_test_ranks.npz
+A1,ICEWS14,TeRDy,Joint CP,0.005,0.005,match,results/local/clean/ICEWS14_TeRDy_valid.json|results/local/clean/ICEWS14_TeRDy_test_ranks.npz
+A1,ICEWS14,TeRDy,Joint DR,0.3,0.3,match,results/local/clean/ICEWS14_TeRDy_valid.json|results/local/clean/ICEWS14_TeRDy_test_ranks.npz
+A1,ICEWS14,TeRDy,Pure K,512,512.0,match,results/local/clean/ICEWS14_TeRDy_valid.json|results/local/clean/ICEWS14_TeRDy_test_ranks.npz
+A1,ICEWS14,TeRDy,Pure tau,0.10,0.1,match,results/local/clean/ICEWS14_TeRDy_valid.json|results/local/clean/ICEWS14_TeRDy_test_ranks.npz
+A2,ICEWS14,TeRDy,Single gain,+0.000289,0.00028941097659499854,match,results/local/clean/ICEWS14_TeRDy_test_ranks.npz|results/local/clean/ICEWS14_TeRDy_s1_test_ranks.npz|results/local/clean/ICEWS14_TeRDy_s2_test_ranks.npz
+A2,ICEWS14,TeRDy,Single SD,0.000412,0.0004118678937294857,match,results/local/clean/ICEWS14_TeRDy_test_ranks.npz|results/local/clean/ICEWS14_TeRDy_s1_test_ranks.npz|results/local/clean/ICEWS14_TeRDy_s2_test_ranks.npz
+A2,ICEWS14,TeRDy,Base gain,+0.004073,0.004072678022178071,match,results/local/clean/ICEWS14_TeRDy_test_ranks.npz|results/local/clean/ICEWS14_TeRDy_s1_test_ranks.npz|results/local/clean/ICEWS14_TeRDy_s2_test_ranks.npz
+A2,ICEWS14,TeRDy,Base SD,0.000606,0.0006058236044936907,match,results/local/clean/ICEWS14_TeRDy_test_ranks.npz|results/local/clean/ICEWS14_TeRDy_s1_test_ranks.npz|results/local/clean/ICEWS14_TeRDy_s2_test_ranks.npz
+A2,ICEWS14,TeRDy,Positive CIs,1,0.0,difference,results/local/clean/ICEWS14_TeRDy_test_ranks.npz|results/local/clean/ICEWS14_TeRDy_s1_test_ranks.npz|results/local/clean/ICEWS14_TeRDy_s2_test_ranks.npz
+A2,ICEWS14,TeRDy,Seeds,3,3.0,match,results/local/clean/ICEWS14_TeRDy_test_ranks.npz|results/local/clean/ICEWS14_TeRDy_s1_test_ranks.npz|results/local/clean/ICEWS14_TeRDy_s2_test_ranks.npz
+A2,ICEWS14,TeRDy,Seed 0 lower,+0.000048,-5.147331530762184e-06,difference,results/local/clean/ICEWS14_TeRDy_test_ranks.npz|results/local/clean/ICEWS14_TeRDy_s1_test_ranks.npz|results/local/clean/ICEWS14_TeRDy_s2_test_ranks.npz
+A2,ICEWS14,TeRDy,Seed 0 upper,+0.001480,0.0015054329346437796,difference,results/local/clean/ICEWS14_TeRDy_test_ranks.npz|results/local/clean/ICEWS14_TeRDy_s1_test_ranks.npz|results/local/clean/ICEWS14_TeRDy_s2_test_ranks.npz
+A3,ICEWS14,TeRDy,tau 30,0.6511,0.6510765028495967,match,results/local/clean/ICEWS14_TeRDy_test.json|results/local/tau3/ICEWS14_TeRDy_test.json
+A3,ICEWS14,TeRDy,tau 3,0.6477,0.6477351234042851,match,results/local/clean/ICEWS14_TeRDy_test.json|results/local/tau3/ICEWS14_TeRDy_test.json
+A3,ICEWS14,TeRDy,Difference,-0.0033,-0.003341379445311654,match,results/local/clean/ICEWS14_TeRDy_test.json|results/local/tau3/ICEWS14_TeRDy_test.json
+A3,ICEWS14,TeRDy,CP marginal,0.0000,0.0,match,results/local/clean/ICEWS14_TeRDy_test.json|results/local/tau3/ICEWS14_TeRDy_test.json
+A4,ICEWS14,TeRDy,Queries,17926,17926.0,match,results/local/timing/ICEWS14_TeRDy.json
+A4,ICEWS14,TeRDy,K,512,512.0,match,results/local/timing/ICEWS14_TeRDy.json
+A4,ICEWS14,TeRDy,tau,0.05,0.05,match,results/local/timing/ICEWS14_TeRDy.json
+A4,ICEWS14,TeRDy,Cache (s),7.69,7.69,match,results/local/timing/ICEWS14_TeRDy.json
+A4,ICEWS14,TeRDy,Forward (s),0.99,0.99,match,results/local/timing/ICEWS14_TeRDy.json
+A4,ICEWS14,TeRDy,Retrieval (s),97.68,97.68,match,results/local/timing/ICEWS14_TeRDy.json
+A4,ICEWS14,TeRDy,CP (s),5.39,5.39,match,results/local/timing/ICEWS14_TeRDy.json
+A4,ICEWS14,TeRDy,Fusion (s),1.18,1.18,match,results/local/timing/ICEWS14_TeRDy.json
+A4,ICEWS14,TeRDy,Total (s),112.93,112.93,match,results/local/timing/ICEWS14_TeRDy.json
+A4,ICEWS14,TeRDy,GPU peak (MiB),3749,3749.3,match,results/local/timing/ICEWS14_TeRDy.json
+A5,ICEWS14,TeRDy,Seen queries,2708,2708.0,match,facts/ICEWS14.npz|results/local/clean/ICEWS14_TeRDy_test_ranks.npz|results/local/clean/ICEWS14_TeRDy_s1_test_ranks.npz|results/local/clean/ICEWS14_TeRDy_s2_test_ranks.npz
+A5,ICEWS14,TeRDy,Seen gain,0.00546,0.005461230049358078,match,facts/ICEWS14.npz|results/local/clean/ICEWS14_TeRDy_test_ranks.npz|results/local/clean/ICEWS14_TeRDy_s1_test_ranks.npz|results/local/clean/ICEWS14_TeRDy_s2_test_ranks.npz
+A5,ICEWS14,TeRDy,Seen SD,0.00291,0.0029094166181793356,match,facts/ICEWS14.npz|results/local/clean/ICEWS14_TeRDy_test_ranks.npz|results/local/clean/ICEWS14_TeRDy_s1_test_ranks.npz|results/local/clean/ICEWS14_TeRDy_s2_test_ranks.npz
+A5,ICEWS14,TeRDy,Unseen queries,15218,15218.0,match,facts/ICEWS14.npz|results/local/clean/ICEWS14_TeRDy_test_ranks.npz|results/local/clean/ICEWS14_TeRDy_s1_test_ranks.npz|results/local/clean/ICEWS14_TeRDy_s2_test_ranks.npz
+A5,ICEWS14,TeRDy,Unseen gain,0.00383,0.0038255891215602036,match,facts/ICEWS14.npz|results/local/clean/ICEWS14_TeRDy_test_ranks.npz|results/local/clean/ICEWS14_TeRDy_s1_test_ranks.npz|results/local/clean/ICEWS14_TeRDy_s2_test_ranks.npz
+A5,ICEWS14,TeRDy,Unseen SD,0.00052,0.0005220344714254913,match,facts/ICEWS14.npz|results/local/clean/ICEWS14_TeRDy_test_ranks.npz|results/local/clean/ICEWS14_TeRDy_s1_test_ranks.npz|results/local/clean/ICEWS14_TeRDy_s2_test_ranks.npz
+A5,ICEWS14,TeRDy,Unseen share (%),80.3,80.2529191709648,match,facts/ICEWS14.npz|results/local/clean/ICEWS14_TeRDy_test_ranks.npz|results/local/clean/ICEWS14_TeRDy_s1_test_ranks.npz|results/local/clean/ICEWS14_TeRDy_s2_test_ranks.npz
+A6,ICEWS14,TeRDy,K,512,512.0,match,results/local/review/isolation.json
+A6,ICEWS14,TeRDy,tau,0.05,0.05,match,results/local/review/isolation.json
+A6,ICEWS14,TeRDy,DR weight,0.3,0.3,match,results/local/review/isolation.json
+A6,ICEWS14,TeRDy,CP weight,0.005,0.005,match,results/local/review/isolation.json
+A6,ICEWS14,TeRDy,VALID-1,+0.000669,0.0006685563036403774,match,results/local/review/isolation.json
+A6,ICEWS14,TeRDy,VALID-2,+0.000834,0.0008338665140380508,match,results/local/review/isolation.json
+A6,ICEWS14,TeRDy,TEST,+0.000512,0.0005121879141991581,match,results/local/review/isolation.json
+A7,ICEWS14,TeRDy,Backbone,0.6465,0.6465469972661038,match,results/local/freqbase/ICEWS14_TeRDy_valid.json|results/local/freqbase/ICEWS14_TeRDy_test.json|results/local/freqbase/ICEWS14_TeRDy_s1_valid.json|results/local/freqbase/ICEWS14_TeRDy_s1_test.json|results/local/freqbase/ICEWS14_TeRDy_s2_valid.json|results/local/freqbase/ICEWS14_TeRDy_s2_test.json
+A7,ICEWS14,TeRDy,Time + relation gain,+0.0005,0.00048125697806307893,match,results/local/freqbase/ICEWS14_TeRDy_valid.json|results/local/freqbase/ICEWS14_TeRDy_test.json|results/local/freqbase/ICEWS14_TeRDy_s1_valid.json|results/local/freqbase/ICEWS14_TeRDy_s1_test.json|results/local/freqbase/ICEWS14_TeRDy_s2_valid.json|results/local/freqbase/ICEWS14_TeRDy_s2_test.json
+A7,ICEWS14,TeRDy,Time + relation SD,0.0000,3.165338113499368e-05,match,results/local/freqbase/ICEWS14_TeRDy_valid.json|results/local/freqbase/ICEWS14_TeRDy_test.json|results/local/freqbase/ICEWS14_TeRDy_s1_valid.json|results/local/freqbase/ICEWS14_TeRDy_s1_test.json|results/local/freqbase/ICEWS14_TeRDy_s2_valid.json|results/local/freqbase/ICEWS14_TeRDy_s2_test.json
+A7,ICEWS14,TeRDy,Frequency gain,+0.0000,1.6769334389987733e-05,match,results/local/freqbase/ICEWS14_TeRDy_valid.json|results/local/freqbase/ICEWS14_TeRDy_test.json|results/local/freqbase/ICEWS14_TeRDy_s1_valid.json|results/local/freqbase/ICEWS14_TeRDy_s1_test.json|results/local/freqbase/ICEWS14_TeRDy_s2_valid.json|results/local/freqbase/ICEWS14_TeRDy_s2_test.json
+A7,ICEWS14,TeRDy,Frequency SD,0.0000,2.90453391725708e-05,match,results/local/freqbase/ICEWS14_TeRDy_valid.json|results/local/freqbase/ICEWS14_TeRDy_test.json|results/local/freqbase/ICEWS14_TeRDy_s1_valid.json|results/local/freqbase/ICEWS14_TeRDy_s1_test.json|results/local/freqbase/ICEWS14_TeRDy_s2_valid.json|results/local/freqbase/ICEWS14_TeRDy_s2_test.json
+A7,ICEWS14,TeRDy,Frequency + relation gain,+0.0006,0.0005573387943410187,match,results/local/freqbase/ICEWS14_TeRDy_valid.json|results/local/freqbase/ICEWS14_TeRDy_test.json|results/local/freqbase/ICEWS14_TeRDy_s1_valid.json|results/local/freqbase/ICEWS14_TeRDy_s1_test.json|results/local/freqbase/ICEWS14_TeRDy_s2_valid.json|results/local/freqbase/ICEWS14_TeRDy_s2_test.json
+A7,ICEWS14,TeRDy,Frequency + relation SD,0.0004,0.0004314941463896086,match,results/local/freqbase/ICEWS14_TeRDy_valid.json|results/local/freqbase/ICEWS14_TeRDy_test.json|results/local/freqbase/ICEWS14_TeRDy_s1_valid.json|results/local/freqbase/ICEWS14_TeRDy_s1_test.json|results/local/freqbase/ICEWS14_TeRDy_s2_valid.json|results/local/freqbase/ICEWS14_TeRDy_s2_test.json
+A7,ICEWS14,TeRDy,Time only gain,+0.0002,0.00016990221024463606,match,results/local/freqbase/ICEWS14_TeRDy_valid.json|results/local/freqbase/ICEWS14_TeRDy_test.json|results/local/freqbase/ICEWS14_TeRDy_s1_valid.json|results/local/freqbase/ICEWS14_TeRDy_s1_test.json|results/local/freqbase/ICEWS14_TeRDy_s2_valid.json|results/local/freqbase/ICEWS14_TeRDy_s2_test.json
+A7,ICEWS14,TeRDy,Time only SD,0.0003,0.00029427926046195907,match,results/local/freqbase/ICEWS14_TeRDy_valid.json|results/local/freqbase/ICEWS14_TeRDy_test.json|results/local/freqbase/ICEWS14_TeRDy_s1_valid.json|results/local/freqbase/ICEWS14_TeRDy_s1_test.json|results/local/freqbase/ICEWS14_TeRDy_s2_valid.json|results/local/freqbase/ICEWS14_TeRDy_s2_test.json
+3,ICEWS14,TCompoundE,Queries,17926,17926.0,match,results/local/tce_paper/ICEWS14_s0_test_ranks.npz|results/local/tce_paper/ICEWS14_s1_test_ranks.npz|results/local/tce_paper/ICEWS14_s2_test_ranks.npz
+3,ICEWS14,TCompoundE,Backbone,0.6433,0.6433305187685269,match,results/local/tce_paper/ICEWS14_s0_test_ranks.npz|results/local/tce_paper/ICEWS14_s1_test_ranks.npz|results/local/tce_paper/ICEWS14_s2_test_ranks.npz
+3,ICEWS14,TCompoundE,+CP,0.6440,0.6440376659073886,match,results/local/tce_paper/ICEWS14_s0_test_ranks.npz|results/local/tce_paper/ICEWS14_s1_test_ranks.npz|results/local/tce_paper/ICEWS14_s2_test_ranks.npz
+3,ICEWS14,TCompoundE,+DR,0.6489,0.648908323669945,match,results/local/tce_paper/ICEWS14_s0_test_ranks.npz|results/local/tce_paper/ICEWS14_s1_test_ranks.npz|results/local/tce_paper/ICEWS14_s2_test_ranks.npz
+3,ICEWS14,TCompoundE,DSR,0.6494,0.6493562511770472,match,results/local/tce_paper/ICEWS14_s0_test_ranks.npz|results/local/tce_paper/ICEWS14_s1_test_ranks.npz|results/local/tce_paper/ICEWS14_s2_test_ranks.npz
+3,ICEWS14,TCompoundE,Retrieval only,0.6400,0.6400396253588766,match,results/local/tce_paper/ICEWS14_s0_test_ranks.npz|results/local/tce_paper/ICEWS14_s1_test_ranks.npz|results/local/tce_paper/ICEWS14_s2_test_ranks.npz
+4,ICEWS14,TCompoundE,Backbone MRR,0.6433,0.6433305187685269,match,results/local/tce_paper/ICEWS14_s0_test_ranks.npz|results/local/tce_paper/ICEWS14_s1_test_ranks.npz|results/local/tce_paper/ICEWS14_s2_test_ranks.npz
+4,ICEWS14,TCompoundE,Backbone H@1,0.5606,0.5606381791810778,match,results/local/tce_paper/ICEWS14_s0_test_ranks.npz|results/local/tce_paper/ICEWS14_s1_test_ranks.npz|results/local/tce_paper/ICEWS14_s2_test_ranks.npz
+4,ICEWS14,TCompoundE,Backbone H@3,0.6934,0.6934248205585928,match,results/local/tce_paper/ICEWS14_s0_test_ranks.npz|results/local/tce_paper/ICEWS14_s1_test_ranks.npz|results/local/tce_paper/ICEWS14_s2_test_ranks.npz
+4,ICEWS14,TCompoundE,Backbone H@10,0.7949,0.7949347316746626,match,results/local/tce_paper/ICEWS14_s0_test_ranks.npz|results/local/tce_paper/ICEWS14_s1_test_ranks.npz|results/local/tce_paper/ICEWS14_s2_test_ranks.npz
+4,ICEWS14,TCompoundE,DSR MRR,0.6494,0.6493562511770472,match,results/local/tce_paper/ICEWS14_s0_test_ranks.npz|results/local/tce_paper/ICEWS14_s1_test_ranks.npz|results/local/tce_paper/ICEWS14_s2_test_ranks.npz
+4,ICEWS14,TCompoundE,DSR H@1,0.5681,0.5681319498679758,match,results/local/tce_paper/ICEWS14_s0_test_ranks.npz|results/local/tce_paper/ICEWS14_s1_test_ranks.npz|results/local/tce_paper/ICEWS14_s2_test_ranks.npz
+4,ICEWS14,TCompoundE,DSR H@3,0.6984,0.698371081111235,match,results/local/tce_paper/ICEWS14_s0_test_ranks.npz|results/local/tce_paper/ICEWS14_s1_test_ranks.npz|results/local/tce_paper/ICEWS14_s2_test_ranks.npz
+4,ICEWS14,TCompoundE,DSR H@10,0.7998,0.7998066123693705,match,results/local/tce_paper/ICEWS14_s0_test_ranks.npz|results/local/tce_paper/ICEWS14_s1_test_ranks.npz|results/local/tce_paper/ICEWS14_s2_test_ranks.npz
+A1,ICEWS14,TCompoundE,CP weight,0.020,0.005,difference,results/local/tce_paper/ICEWS14_s0_valid.json|results/local/tce_paper/ICEWS14_s0_test_ranks.npz
+A1,ICEWS14,TCompoundE,DR K,256,128.0,difference,results/local/tce_paper/ICEWS14_s0_valid.json|results/local/tce_paper/ICEWS14_s0_test_ranks.npz
+A1,ICEWS14,TCompoundE,DR tau,0.05,0.05,match,results/local/tce_paper/ICEWS14_s0_valid.json|results/local/tce_paper/ICEWS14_s0_test_ranks.npz
+A1,ICEWS14,TCompoundE,DR weight,0.3,0.3,match,results/local/tce_paper/ICEWS14_s0_valid.json|results/local/tce_paper/ICEWS14_s0_test_ranks.npz
+A1,ICEWS14,TCompoundE,Joint K,256,256.0,match,results/local/tce_paper/ICEWS14_s0_valid.json|results/local/tce_paper/ICEWS14_s0_test_ranks.npz
+A1,ICEWS14,TCompoundE,Joint tau,0.05,0.05,match,results/local/tce_paper/ICEWS14_s0_valid.json|results/local/tce_paper/ICEWS14_s0_test_ranks.npz
+A1,ICEWS14,TCompoundE,Joint CP,0.020,0.02,match,results/local/tce_paper/ICEWS14_s0_valid.json|results/local/tce_paper/ICEWS14_s0_test_ranks.npz
+A1,ICEWS14,TCompoundE,Joint DR,0.3,0.3,match,results/local/tce_paper/ICEWS14_s0_valid.json|results/local/tce_paper/ICEWS14_s0_test_ranks.npz
+A1,ICEWS14,TCompoundE,Pure K,128,128.0,match,results/local/tce_paper/ICEWS14_s0_valid.json|results/local/tce_paper/ICEWS14_s0_test_ranks.npz
+A1,ICEWS14,TCompoundE,Pure tau,0.10,0.1,match,results/local/tce_paper/ICEWS14_s0_valid.json|results/local/tce_paper/ICEWS14_s0_test_ranks.npz
+A2,ICEWS14,TCompoundE,Single gain,+0.000448,0.0004479275071022452,match,results/local/tce_paper/ICEWS14_s0_test_ranks.npz|results/local/tce_paper/ICEWS14_s1_test_ranks.npz|results/local/tce_paper/ICEWS14_s2_test_ranks.npz
+A2,ICEWS14,TCompoundE,Single SD,0.000284,0.0002833590170210605,difference,results/local/tce_paper/ICEWS14_s0_test_ranks.npz|results/local/tce_paper/ICEWS14_s1_test_ranks.npz|results/local/tce_paper/ICEWS14_s2_test_ranks.npz
+A2,ICEWS14,TCompoundE,Base gain,+0.006026,0.006025732408520297,match,results/local/tce_paper/ICEWS14_s0_test_ranks.npz|results/local/tce_paper/ICEWS14_s1_test_ranks.npz|results/local/tce_paper/ICEWS14_s2_test_ranks.npz
+A2,ICEWS14,TCompoundE,Base SD,0.000449,0.0004488159853586296,match,results/local/tce_paper/ICEWS14_s0_test_ranks.npz|results/local/tce_paper/ICEWS14_s1_test_ranks.npz|results/local/tce_paper/ICEWS14_s2_test_ranks.npz
+A2,ICEWS14,TCompoundE,Positive CIs,0,0.0,match,results/local/tce_paper/ICEWS14_s0_test_ranks.npz|results/local/tce_paper/ICEWS14_s1_test_ranks.npz|results/local/tce_paper/ICEWS14_s2_test_ranks.npz
+A2,ICEWS14,TCompoundE,Seeds,3,3.0,match,results/local/tce_paper/ICEWS14_s0_test_ranks.npz|results/local/tce_paper/ICEWS14_s1_test_ranks.npz|results/local/tce_paper/ICEWS14_s2_test_ranks.npz
+A2,ICEWS14,TCompoundE,Seed 0 lower,-0.000592,-0.0006891004224538255,difference,results/local/tce_paper/ICEWS14_s0_test_ranks.npz|results/local/tce_paper/ICEWS14_s1_test_ranks.npz|results/local/tce_paper/ICEWS14_s2_test_ranks.npz
+A2,ICEWS14,TCompoundE,Seed 0 upper,+0.001531,0.001615136007376575,difference,results/local/tce_paper/ICEWS14_s0_test_ranks.npz|results/local/tce_paper/ICEWS14_s1_test_ranks.npz|results/local/tce_paper/ICEWS14_s2_test_ranks.npz
+A3,ICEWS14,TCompoundE,tau 30,0.6494,0.64935499813067,match,results/local/tce_paper/tau3/ICEWS14_TCompoundE_taucp30_test.json|results/local/tce_paper/tau3/ICEWS14_TCompoundE_taucp3_test_v2.json
+A3,ICEWS14,TCompoundE,tau 3,0.6476,0.6475981351108994,match,results/local/tce_paper/tau3/ICEWS14_TCompoundE_taucp30_test.json|results/local/tce_paper/tau3/ICEWS14_TCompoundE_taucp3_test_v2.json
+A3,ICEWS14,TCompoundE,Difference,-0.0018,-0.001756863019770627,match,results/local/tce_paper/tau3/ICEWS14_TCompoundE_taucp30_test.json|results/local/tce_paper/tau3/ICEWS14_TCompoundE_taucp3_test_v2.json
+A3,ICEWS14,TCompoundE,CP marginal,0.0000,0.0,match,results/local/tce_paper/tau3/ICEWS14_TCompoundE_taucp30_test.json|results/local/tce_paper/tau3/ICEWS14_TCompoundE_taucp3_test_v2.json
+A4,ICEWS14,TCompoundE,Queries,17926,17926.0,match,results/local/tce_paper/timing/ICEWS14_TCompoundE_stream.json
+A4,ICEWS14,TCompoundE,K,256,256.0,match,results/local/tce_paper/timing/ICEWS14_TCompoundE_stream.json
+A4,ICEWS14,TCompoundE,tau,0.05,0.05,match,results/local/tce_paper/timing/ICEWS14_TCompoundE_stream.json
+A4,ICEWS14,TCompoundE,Cache (s),0.29,0.29,match,results/local/tce_paper/timing/ICEWS14_TCompoundE_stream.json
+A4,ICEWS14,TCompoundE,Forward (s),0.63,0.63,match,results/local/tce_paper/timing/ICEWS14_TCompoundE_stream.json
+A4,ICEWS14,TCompoundE,Retrieval (s),3.29,3.29,match,results/local/tce_paper/timing/ICEWS14_TCompoundE_stream.json
+A4,ICEWS14,TCompoundE,CP (s),2.25,2.25,match,results/local/tce_paper/timing/ICEWS14_TCompoundE_stream.json
+A4,ICEWS14,TCompoundE,Fusion (s),1.71,1.71,match,results/local/tce_paper/timing/ICEWS14_TCompoundE_stream.json
+A4,ICEWS14,TCompoundE,Total (s),8.17,8.17,match,results/local/tce_paper/timing/ICEWS14_TCompoundE_stream.json
+A4,ICEWS14,TCompoundE,GPU peak (MiB),4531,4530.9,match,results/local/tce_paper/timing/ICEWS14_TCompoundE_stream.json
+A5,ICEWS14,TCompoundE,Seen queries,2708,2708.0,match,facts/ICEWS14.npz|results/local/tce_paper/ICEWS14_s0_test_ranks.npz|results/local/tce_paper/ICEWS14_s1_test_ranks.npz|results/local/tce_paper/ICEWS14_s2_test_ranks.npz
+A5,ICEWS14,TCompoundE,Seen gain,0.00727,0.007267309117917362,match,facts/ICEWS14.npz|results/local/tce_paper/ICEWS14_s0_test_ranks.npz|results/local/tce_paper/ICEWS14_s1_test_ranks.npz|results/local/tce_paper/ICEWS14_s2_test_ranks.npz
+A5,ICEWS14,TCompoundE,Seen SD,0.00363,0.0036260567264691486,match,facts/ICEWS14.npz|results/local/tce_paper/ICEWS14_s0_test_ranks.npz|results/local/tce_paper/ICEWS14_s1_test_ranks.npz|results/local/tce_paper/ICEWS14_s2_test_ranks.npz
+A5,ICEWS14,TCompoundE,Unseen queries,15218,15218.0,match,facts/ICEWS14.npz|results/local/tce_paper/ICEWS14_s0_test_ranks.npz|results/local/tce_paper/ICEWS14_s1_test_ranks.npz|results/local/tce_paper/ICEWS14_s2_test_ranks.npz
+A5,ICEWS14,TCompoundE,Unseen gain,0.00580,0.0058047973494424,match,facts/ICEWS14.npz|results/local/tce_paper/ICEWS14_s0_test_ranks.npz|results/local/tce_paper/ICEWS14_s1_test_ranks.npz|results/local/tce_paper/ICEWS14_s2_test_ranks.npz
+A5,ICEWS14,TCompoundE,Unseen SD,0.00110,0.0010971196131499513,match,facts/ICEWS14.npz|results/local/tce_paper/ICEWS14_s0_test_ranks.npz|results/local/tce_paper/ICEWS14_s1_test_ranks.npz|results/local/tce_paper/ICEWS14_s2_test_ranks.npz
+A5,ICEWS14,TCompoundE,Unseen share (%),81.4,81.38528078861587,match,facts/ICEWS14.npz|results/local/tce_paper/ICEWS14_s0_test_ranks.npz|results/local/tce_paper/ICEWS14_s1_test_ranks.npz|results/local/tce_paper/ICEWS14_s2_test_ranks.npz
+A6,ICEWS14,TCompoundE,K,256,256.0,match,results/local/tce_paper/iso_valid_summary.json|results/local/tce_paper/iso_ICEWS14_s0.json|results/local/tce_paper/ICEWS14_s0_test_ranks.npz
+A6,ICEWS14,TCompoundE,tau,0.05,0.05,match,results/local/tce_paper/iso_valid_summary.json|results/local/tce_paper/iso_ICEWS14_s0.json|results/local/tce_paper/ICEWS14_s0_test_ranks.npz
+A6,ICEWS14,TCompoundE,DR weight,0.3,0.3,match,results/local/tce_paper/iso_valid_summary.json|results/local/tce_paper/iso_ICEWS14_s0.json|results/local/tce_paper/ICEWS14_s0_test_ranks.npz
+A6,ICEWS14,TCompoundE,CP weight,0.020,0.02,match,results/local/tce_paper/iso_valid_summary.json|results/local/tce_paper/iso_ICEWS14_s0.json|results/local/tce_paper/ICEWS14_s0_test_ranks.npz
+A6,ICEWS14,TCompoundE,VALID-1,+0.000912,0.0009115331185686193,match,results/local/tce_paper/iso_valid_summary.json|results/local/tce_paper/iso_ICEWS14_s0.json|results/local/tce_paper/ICEWS14_s0_test_ranks.npz
+A6,ICEWS14,TCompoundE,VALID-2,-0.000113,-0.00011291212980613086,match,results/local/tce_paper/iso_valid_summary.json|results/local/tce_paper/iso_ICEWS14_s0.json|results/local/tce_paper/ICEWS14_s0_test_ranks.npz
+A6,ICEWS14,TCompoundE,TEST,+0.000670,0.000670386350414387,match,results/local/tce_paper/iso_valid_summary.json|results/local/tce_paper/iso_ICEWS14_s0.json|results/local/tce_paper/ICEWS14_s0_test_ranks.npz
+A7,ICEWS14,TCompoundE,Backbone,0.6433,0.6433305187685269,match,results/local/tce_paper/freq/ICEWS14_s0_valid.json|results/local/tce_paper/freq/ICEWS14_s0_test.json|results/local/tce_paper/freq/ICEWS14_s1_valid.json|results/local/tce_paper/freq/ICEWS14_s1_test.json|results/local/tce_paper/freq/ICEWS14_s2_valid.json|results/local/tce_paper/freq/ICEWS14_s2_test.json
+A7,ICEWS14,TCompoundE,Time + relation gain,+0.0007,0.0007071471388617375,match,results/local/tce_paper/freq/ICEWS14_s0_valid.json|results/local/tce_paper/freq/ICEWS14_s0_test.json|results/local/tce_paper/freq/ICEWS14_s1_valid.json|results/local/tce_paper/freq/ICEWS14_s1_test.json|results/local/tce_paper/freq/ICEWS14_s2_valid.json|results/local/tce_paper/freq/ICEWS14_s2_test.json
+A7,ICEWS14,TCompoundE,Time + relation SD,0.0004,0.0004050987677609295,match,results/local/tce_paper/freq/ICEWS14_s0_valid.json|results/local/tce_paper/freq/ICEWS14_s0_test.json|results/local/tce_paper/freq/ICEWS14_s1_valid.json|results/local/tce_paper/freq/ICEWS14_s1_test.json|results/local/tce_paper/freq/ICEWS14_s2_valid.json|results/local/tce_paper/freq/ICEWS14_s2_test.json
+A7,ICEWS14,TCompoundE,Frequency gain,-0.0000,-2.946535646071909e-05,match,results/local/tce_paper/freq/ICEWS14_s0_valid.json|results/local/tce_paper/freq/ICEWS14_s0_test.json|results/local/tce_paper/freq/ICEWS14_s1_valid.json|results/local/tce_paper/freq/ICEWS14_s1_test.json|results/local/tce_paper/freq/ICEWS14_s2_valid.json|results/local/tce_paper/freq/ICEWS14_s2_test.json
+A7,ICEWS14,TCompoundE,Frequency SD,0.0001,5.103549445309334e-05,match,results/local/tce_paper/freq/ICEWS14_s0_valid.json|results/local/tce_paper/freq/ICEWS14_s0_test.json|results/local/tce_paper/freq/ICEWS14_s1_valid.json|results/local/tce_paper/freq/ICEWS14_s1_test.json|results/local/tce_paper/freq/ICEWS14_s2_valid.json|results/local/tce_paper/freq/ICEWS14_s2_test.json
+A7,ICEWS14,TCompoundE,Frequency + relation gain,+0.0002,0.00016976146000854028,match,results/local/tce_paper/freq/ICEWS14_s0_valid.json|results/local/tce_paper/freq/ICEWS14_s0_test.json|results/local/tce_paper/freq/ICEWS14_s1_valid.json|results/local/tce_paper/freq/ICEWS14_s1_test.json|results/local/tce_paper/freq/ICEWS14_s2_valid.json|results/local/tce_paper/freq/ICEWS14_s2_test.json
+A7,ICEWS14,TCompoundE,Frequency + relation SD,0.0002,0.00015009916866869018,match,results/local/tce_paper/freq/ICEWS14_s0_valid.json|results/local/tce_paper/freq/ICEWS14_s0_test.json|results/local/tce_paper/freq/ICEWS14_s1_valid.json|results/local/tce_paper/freq/ICEWS14_s1_test.json|results/local/tce_paper/freq/ICEWS14_s2_valid.json|results/local/tce_paper/freq/ICEWS14_s2_test.json
+A7,ICEWS14,TCompoundE,Time only gain,-0.0000,-1.1980175017504516e-05,match,results/local/tce_paper/freq/ICEWS14_s0_valid.json|results/local/tce_paper/freq/ICEWS14_s0_test.json|results/local/tce_paper/freq/ICEWS14_s1_valid.json|results/local/tce_paper/freq/ICEWS14_s1_test.json|results/local/tce_paper/freq/ICEWS14_s2_valid.json|results/local/tce_paper/freq/ICEWS14_s2_test.json
+A7,ICEWS14,TCompoundE,Time only SD,0.0000,2.0750271813885188e-05,match,results/local/tce_paper/freq/ICEWS14_s0_valid.json|results/local/tce_paper/freq/ICEWS14_s0_test.json|results/local/tce_paper/freq/ICEWS14_s1_valid.json|results/local/tce_paper/freq/ICEWS14_s1_test.json|results/local/tce_paper/freq/ICEWS14_s2_valid.json|results/local/tce_paper/freq/ICEWS14_s2_test.json
+3,ICEWS05-15,TeRDy,Queries,92184,92184.0,match,results/local/clean/ICEWS05-15_TeRDy_test_ranks.npz|results/local/clean/ICEWS05-15_TeRDy_s1_test_ranks.npz|results/local/clean/ICEWS05-15_TeRDy_s2_test_ranks.npz
+3,ICEWS05-15,TeRDy,Backbone,0.6980,0.698034423311507,match,results/local/clean/ICEWS05-15_TeRDy_test_ranks.npz|results/local/clean/ICEWS05-15_TeRDy_s1_test_ranks.npz|results/local/clean/ICEWS05-15_TeRDy_s2_test_ranks.npz
+3,ICEWS05-15,TeRDy,+CP,0.7007,0.7007343622984,match,results/local/clean/ICEWS05-15_TeRDy_test_ranks.npz|results/local/clean/ICEWS05-15_TeRDy_s1_test_ranks.npz|results/local/clean/ICEWS05-15_TeRDy_s2_test_ranks.npz
+3,ICEWS05-15,TeRDy,+DR,0.7020,0.7019604738659463,match,results/local/clean/ICEWS05-15_TeRDy_test_ranks.npz|results/local/clean/ICEWS05-15_TeRDy_s1_test_ranks.npz|results/local/clean/ICEWS05-15_TeRDy_s2_test_ranks.npz
+3,ICEWS05-15,TeRDy,DSR,0.7035,0.7035409231712034,match,results/local/clean/ICEWS05-15_TeRDy_test_ranks.npz|results/local/clean/ICEWS05-15_TeRDy_s1_test_ranks.npz|results/local/clean/ICEWS05-15_TeRDy_s2_test_ranks.npz
+3,ICEWS05-15,TeRDy,Retrieval only,0.6619,0.6619444387063275,match,results/local/clean/ICEWS05-15_TeRDy_test_ranks.npz|results/local/clean/ICEWS05-15_TeRDy_s1_test_ranks.npz|results/local/clean/ICEWS05-15_TeRDy_s2_test_ranks.npz
+2,ICEWS05-15,TeRDy,MRR,0.704,0.7035409231712034,match,results/local/clean/ICEWS05-15_TeRDy_test_ranks.npz|results/local/clean/ICEWS05-15_TeRDy_s1_test_ranks.npz|results/local/clean/ICEWS05-15_TeRDy_s2_test_ranks.npz
+2,ICEWS05-15,TeRDy,H@1,0.623,0.6225158378894385,match,results/local/clean/ICEWS05-15_TeRDy_test_ranks.npz|results/local/clean/ICEWS05-15_TeRDy_s1_test_ranks.npz|results/local/clean/ICEWS05-15_TeRDy_s2_test_ranks.npz
+2,ICEWS05-15,TeRDy,H@3,0.756,0.7561362781683011,match,results/local/clean/ICEWS05-15_TeRDy_test_ranks.npz|results/local/clean/ICEWS05-15_TeRDy_s1_test_ranks.npz|results/local/clean/ICEWS05-15_TeRDy_s2_test_ranks.npz
+2,ICEWS05-15,TeRDy,H@10,0.850,0.849529202464636,match,results/local/clean/ICEWS05-15_TeRDy_test_ranks.npz|results/local/clean/ICEWS05-15_TeRDy_s1_test_ranks.npz|results/local/clean/ICEWS05-15_TeRDy_s2_test_ranks.npz
+4,ICEWS05-15,TeRDy,Backbone MRR,0.6980,0.698034423311507,match,results/local/clean/ICEWS05-15_TeRDy_test_ranks.npz|results/local/clean/ICEWS05-15_TeRDy_s1_test_ranks.npz|results/local/clean/ICEWS05-15_TeRDy_s2_test_ranks.npz
+4,ICEWS05-15,TeRDy,Backbone H@1,0.6168,0.6168279383262462,match,results/local/clean/ICEWS05-15_TeRDy_test_ranks.npz|results/local/clean/ICEWS05-15_TeRDy_s1_test_ranks.npz|results/local/clean/ICEWS05-15_TeRDy_s2_test_ranks.npz
+4,ICEWS05-15,TeRDy,Backbone H@3,0.7495,0.7494539905695855,match,results/local/clean/ICEWS05-15_TeRDy_test_ranks.npz|results/local/clean/ICEWS05-15_TeRDy_s1_test_ranks.npz|results/local/clean/ICEWS05-15_TeRDy_s2_test_ranks.npz
+4,ICEWS05-15,TeRDy,Backbone H@10,0.8457,0.8456709768868061,match,results/local/clean/ICEWS05-15_TeRDy_test_ranks.npz|results/local/clean/ICEWS05-15_TeRDy_s1_test_ranks.npz|results/local/clean/ICEWS05-15_TeRDy_s2_test_ranks.npz
+4,ICEWS05-15,TeRDy,DSR MRR,0.7035,0.7035409231712034,match,results/local/clean/ICEWS05-15_TeRDy_test_ranks.npz|results/local/clean/ICEWS05-15_TeRDy_s1_test_ranks.npz|results/local/clean/ICEWS05-15_TeRDy_s2_test_ranks.npz
+4,ICEWS05-15,TeRDy,DSR H@1,0.6225,0.6225158378894385,match,results/local/clean/ICEWS05-15_TeRDy_test_ranks.npz|results/local/clean/ICEWS05-15_TeRDy_s1_test_ranks.npz|results/local/clean/ICEWS05-15_TeRDy_s2_test_ranks.npz
+4,ICEWS05-15,TeRDy,DSR H@3,0.7561,0.7561362781683011,match,results/local/clean/ICEWS05-15_TeRDy_test_ranks.npz|results/local/clean/ICEWS05-15_TeRDy_s1_test_ranks.npz|results/local/clean/ICEWS05-15_TeRDy_s2_test_ranks.npz
+4,ICEWS05-15,TeRDy,DSR H@10,0.8495,0.849529202464636,match,results/local/clean/ICEWS05-15_TeRDy_test_ranks.npz|results/local/clean/ICEWS05-15_TeRDy_s1_test_ranks.npz|results/local/clean/ICEWS05-15_TeRDy_s2_test_ranks.npz
+A1,ICEWS05-15,TeRDy,CP weight,0.050,0.02,difference,results/local/clean/ICEWS05-15_TeRDy_valid.json|results/local/clean/ICEWS05-15_TeRDy_test_ranks.npz
+A1,ICEWS05-15,TeRDy,DR K,512,512.0,match,results/local/clean/ICEWS05-15_TeRDy_valid.json|results/local/clean/ICEWS05-15_TeRDy_test_ranks.npz
+A1,ICEWS05-15,TeRDy,DR tau,0.10,0.1,match,results/local/clean/ICEWS05-15_TeRDy_valid.json|results/local/clean/ICEWS05-15_TeRDy_test_ranks.npz
+A1,ICEWS05-15,TeRDy,DR weight,0.3,0.3,match,results/local/clean/ICEWS05-15_TeRDy_valid.json|results/local/clean/ICEWS05-15_TeRDy_test_ranks.npz
+A1,ICEWS05-15,TeRDy,Joint K,512,512.0,match,results/local/clean/ICEWS05-15_TeRDy_valid.json|results/local/clean/ICEWS05-15_TeRDy_test_ranks.npz
+A1,ICEWS05-15,TeRDy,Joint tau,0.10,0.1,match,results/local/clean/ICEWS05-15_TeRDy_valid.json|results/local/clean/ICEWS05-15_TeRDy_test_ranks.npz
+A1,ICEWS05-15,TeRDy,Joint CP,0.020,0.02,match,results/local/clean/ICEWS05-15_TeRDy_valid.json|results/local/clean/ICEWS05-15_TeRDy_test_ranks.npz
+A1,ICEWS05-15,TeRDy,Joint DR,0.3,0.3,match,results/local/clean/ICEWS05-15_TeRDy_valid.json|results/local/clean/ICEWS05-15_TeRDy_test_ranks.npz
+A1,ICEWS05-15,TeRDy,Pure K,512,512.0,match,results/local/clean/ICEWS05-15_TeRDy_valid.json|results/local/clean/ICEWS05-15_TeRDy_test_ranks.npz
+A1,ICEWS05-15,TeRDy,Pure tau,0.10,0.1,match,results/local/clean/ICEWS05-15_TeRDy_valid.json|results/local/clean/ICEWS05-15_TeRDy_test_ranks.npz
+A2,ICEWS05-15,TeRDy,Single gain,+0.001580,0.0015804493052571367,match,results/local/clean/ICEWS05-15_TeRDy_test_ranks.npz|results/local/clean/ICEWS05-15_TeRDy_s1_test_ranks.npz|results/local/clean/ICEWS05-15_TeRDy_s2_test_ranks.npz
+A2,ICEWS05-15,TeRDy,Single SD,0.000083,8.285528980477467e-05,match,results/local/clean/ICEWS05-15_TeRDy_test_ranks.npz|results/local/clean/ICEWS05-15_TeRDy_s1_test_ranks.npz|results/local/clean/ICEWS05-15_TeRDy_s2_test_ranks.npz
+A2,ICEWS05-15,TeRDy,Base gain,+0.005506,0.005506499859696386,match,results/local/clean/ICEWS05-15_TeRDy_test_ranks.npz|results/local/clean/ICEWS05-15_TeRDy_s1_test_ranks.npz|results/local/clean/ICEWS05-15_TeRDy_s2_test_ranks.npz
+A2,ICEWS05-15,TeRDy,Base SD,0.000416,0.000416468492826934,match,results/local/clean/ICEWS05-15_TeRDy_test_ranks.npz|results/local/clean/ICEWS05-15_TeRDy_s1_test_ranks.npz|results/local/clean/ICEWS05-15_TeRDy_s2_test_ranks.npz
+A2,ICEWS05-15,TeRDy,Positive CIs,3,3.0,match,results/local/clean/ICEWS05-15_TeRDy_test_ranks.npz|results/local/clean/ICEWS05-15_TeRDy_s1_test_ranks.npz|results/local/clean/ICEWS05-15_TeRDy_s2_test_ranks.npz
+A2,ICEWS05-15,TeRDy,Seeds,3,3.0,match,results/local/clean/ICEWS05-15_TeRDy_test_ranks.npz|results/local/clean/ICEWS05-15_TeRDy_s1_test_ranks.npz|results/local/clean/ICEWS05-15_TeRDy_s2_test_ranks.npz
+A2,ICEWS05-15,TeRDy,Seed 0 lower,+0.001263,0.0010522020740086038,difference,results/local/clean/ICEWS05-15_TeRDy_test_ranks.npz|results/local/clean/ICEWS05-15_TeRDy_s1_test_ranks.npz|results/local/clean/ICEWS05-15_TeRDy_s2_test_ranks.npz
+A2,ICEWS05-15,TeRDy,Seed 0 upper,+0.002087,0.002281799792996267,difference,results/local/clean/ICEWS05-15_TeRDy_test_ranks.npz|results/local/clean/ICEWS05-15_TeRDy_s1_test_ranks.npz|results/local/clean/ICEWS05-15_TeRDy_s2_test_ranks.npz
+A3,ICEWS05-15,TeRDy,tau 30,0.7038,0.703773443545101,match,results/local/clean/ICEWS05-15_TeRDy_test.json|results/local/tau3/ICEWS05-15_TeRDy_test.json
+A3,ICEWS05-15,TeRDy,tau 3,0.7016,0.7015984483860541,match,results/local/clean/ICEWS05-15_TeRDy_test.json|results/local/tau3/ICEWS05-15_TeRDy_test.json
+A3,ICEWS05-15,TeRDy,Difference,-0.0022,-0.002174995159046844,match,results/local/clean/ICEWS05-15_TeRDy_test.json|results/local/tau3/ICEWS05-15_TeRDy_test.json
+A3,ICEWS05-15,TeRDy,CP marginal,0.0000,0.0,match,results/local/clean/ICEWS05-15_TeRDy_test.json|results/local/tau3/ICEWS05-15_TeRDy_test.json
+A4,ICEWS05-15,TeRDy,Queries,92184,92184.0,match,results/local/timing/ICEWS05-15_TeRDy.json
+A4,ICEWS05-15,TeRDy,K,512,512.0,match,results/local/timing/ICEWS05-15_TeRDy.json
+A4,ICEWS05-15,TeRDy,tau,0.10,0.1,match,results/local/timing/ICEWS05-15_TeRDy.json
+A4,ICEWS05-15,TeRDy,Cache (s),2.40,2.4,match,results/local/timing/ICEWS05-15_TeRDy.json
+A4,ICEWS05-15,TeRDy,Forward (s),6.01,6.01,match,results/local/timing/ICEWS05-15_TeRDy.json
+A4,ICEWS05-15,TeRDy,Retrieval (s),121.72,121.72,match,results/local/timing/ICEWS05-15_TeRDy.json
+A4,ICEWS05-15,TeRDy,CP (s),24.61,24.61,match,results/local/timing/ICEWS05-15_TeRDy.json
+A4,ICEWS05-15,TeRDy,Fusion (s),33.66,33.66,match,results/local/timing/ICEWS05-15_TeRDy.json
+A4,ICEWS05-15,TeRDy,Total (s),188.40,188.4,match,results/local/timing/ICEWS05-15_TeRDy.json
+A4,ICEWS05-15,TeRDy,GPU peak (MiB),12273,12272.8,match,results/local/timing/ICEWS05-15_TeRDy.json
+A5,ICEWS05-15,TeRDy,Seen queries,11732,11732.0,match,facts/ICEWS05-15.npz|results/local/clean/ICEWS05-15_TeRDy_test_ranks.npz|results/local/clean/ICEWS05-15_TeRDy_s1_test_ranks.npz|results/local/clean/ICEWS05-15_TeRDy_s2_test_ranks.npz
+A5,ICEWS05-15,TeRDy,Seen gain,0.00446,0.004461543283730651,match,facts/ICEWS05-15.npz|results/local/clean/ICEWS05-15_TeRDy_test_ranks.npz|results/local/clean/ICEWS05-15_TeRDy_s1_test_ranks.npz|results/local/clean/ICEWS05-15_TeRDy_s2_test_ranks.npz
+A5,ICEWS05-15,TeRDy,Seen SD,0.00056,0.0005589472557370376,match,facts/ICEWS05-15.npz|results/local/clean/ICEWS05-15_TeRDy_test_ranks.npz|results/local/clean/ICEWS05-15_TeRDy_s1_test_ranks.npz|results/local/clean/ICEWS05-15_TeRDy_s2_test_ranks.npz
+A5,ICEWS05-15,TeRDy,Unseen queries,80452,80452.0,match,facts/ICEWS05-15.npz|results/local/clean/ICEWS05-15_TeRDy_test_ranks.npz|results/local/clean/ICEWS05-15_TeRDy_s1_test_ranks.npz|results/local/clean/ICEWS05-15_TeRDy_s2_test_ranks.npz
+A5,ICEWS05-15,TeRDy,Unseen gain,0.00566,0.005658881783691245,match,facts/ICEWS05-15.npz|results/local/clean/ICEWS05-15_TeRDy_test_ranks.npz|results/local/clean/ICEWS05-15_TeRDy_s1_test_ranks.npz|results/local/clean/ICEWS05-15_TeRDy_s2_test_ranks.npz
+A5,ICEWS05-15,TeRDy,Unseen SD,0.00045,0.00044837115071050964,match,facts/ICEWS05-15.npz|results/local/clean/ICEWS05-15_TeRDy_test_ranks.npz|results/local/clean/ICEWS05-15_TeRDy_s1_test_ranks.npz|results/local/clean/ICEWS05-15_TeRDy_s2_test_ranks.npz
+A5,ICEWS05-15,TeRDy,Unseen share (%),89.7,89.67465256541277,match,facts/ICEWS05-15.npz|results/local/clean/ICEWS05-15_TeRDy_test_ranks.npz|results/local/clean/ICEWS05-15_TeRDy_s1_test_ranks.npz|results/local/clean/ICEWS05-15_TeRDy_s2_test_ranks.npz
+A6,ICEWS05-15,TeRDy,K,512,512.0,match,results/local/review/isolation.json
+A6,ICEWS05-15,TeRDy,tau,0.10,0.1,match,results/local/review/isolation.json
+A6,ICEWS05-15,TeRDy,DR weight,0.3,0.3,match,results/local/review/isolation.json
+A6,ICEWS05-15,TeRDy,CP weight,0.020,0.02,match,results/local/review/isolation.json
+A6,ICEWS05-15,TeRDy,VALID-1,+0.001766,0.0017661546015929064,match,results/local/review/isolation.json
+A6,ICEWS05-15,TeRDy,VALID-2,+0.001539,0.0015388498972666032,match,results/local/review/isolation.json
+A6,ICEWS05-15,TeRDy,TEST,+0.001673,0.0016733667234789529,match,results/local/review/isolation.json
+A7,ICEWS05-15,TeRDy,Backbone,0.6980,0.6980326666994344,match,results/local/freqbase/ICEWS05-15_TeRDy_valid.json|results/local/freqbase/ICEWS05-15_TeRDy_test.json|results/local/freqbase/ICEWS05-15_TeRDy_s1_valid.json|results/local/freqbase/ICEWS05-15_TeRDy_s1_test.json|results/local/freqbase/ICEWS05-15_TeRDy_s2_valid.json|results/local/freqbase/ICEWS05-15_TeRDy_s2_test.json
+A7,ICEWS05-15,TeRDy,Time + relation gain,+0.0027,0.002703499191276585,match,results/local/freqbase/ICEWS05-15_TeRDy_valid.json|results/local/freqbase/ICEWS05-15_TeRDy_test.json|results/local/freqbase/ICEWS05-15_TeRDy_s1_valid.json|results/local/freqbase/ICEWS05-15_TeRDy_s1_test.json|results/local/freqbase/ICEWS05-15_TeRDy_s2_valid.json|results/local/freqbase/ICEWS05-15_TeRDy_s2_test.json
+A7,ICEWS05-15,TeRDy,Time + relation SD,0.0004,0.000350625630935659,match,results/local/freqbase/ICEWS05-15_TeRDy_valid.json|results/local/freqbase/ICEWS05-15_TeRDy_test.json|results/local/freqbase/ICEWS05-15_TeRDy_s1_valid.json|results/local/freqbase/ICEWS05-15_TeRDy_s1_test.json|results/local/freqbase/ICEWS05-15_TeRDy_s2_valid.json|results/local/freqbase/ICEWS05-15_TeRDy_s2_test.json
+A7,ICEWS05-15,TeRDy,Frequency gain,+0.0013,0.0012632066640708335,match,results/local/freqbase/ICEWS05-15_TeRDy_valid.json|results/local/freqbase/ICEWS05-15_TeRDy_test.json|results/local/freqbase/ICEWS05-15_TeRDy_s1_valid.json|results/local/freqbase/ICEWS05-15_TeRDy_s1_test.json|results/local/freqbase/ICEWS05-15_TeRDy_s2_valid.json|results/local/freqbase/ICEWS05-15_TeRDy_s2_test.json
+A7,ICEWS05-15,TeRDy,Frequency SD,0.0001,9.742284262125007e-05,match,results/local/freqbase/ICEWS05-15_TeRDy_valid.json|results/local/freqbase/ICEWS05-15_TeRDy_test.json|results/local/freqbase/ICEWS05-15_TeRDy_s1_valid.json|results/local/freqbase/ICEWS05-15_TeRDy_s1_test.json|results/local/freqbase/ICEWS05-15_TeRDy_s2_valid.json|results/local/freqbase/ICEWS05-15_TeRDy_s2_test.json
+A7,ICEWS05-15,TeRDy,Frequency + relation gain,+0.0023,0.002296702424955869,match,results/local/freqbase/ICEWS05-15_TeRDy_valid.json|results/local/freqbase/ICEWS05-15_TeRDy_test.json|results/local/freqbase/ICEWS05-15_TeRDy_s1_valid.json|results/local/freqbase/ICEWS05-15_TeRDy_s1_test.json|results/local/freqbase/ICEWS05-15_TeRDy_s2_valid.json|results/local/freqbase/ICEWS05-15_TeRDy_s2_test.json
+A7,ICEWS05-15,TeRDy,Frequency + relation SD,0.0001,6.142270950277676e-05,match,results/local/freqbase/ICEWS05-15_TeRDy_valid.json|results/local/freqbase/ICEWS05-15_TeRDy_test.json|results/local/freqbase/ICEWS05-15_TeRDy_s1_valid.json|results/local/freqbase/ICEWS05-15_TeRDy_s1_test.json|results/local/freqbase/ICEWS05-15_TeRDy_s2_valid.json|results/local/freqbase/ICEWS05-15_TeRDy_s2_test.json
+A7,ICEWS05-15,TeRDy,Time only gain,+0.0012,0.0012012625864964062,match,results/local/freqbase/ICEWS05-15_TeRDy_valid.json|results/local/freqbase/ICEWS05-15_TeRDy_test.json|results/local/freqbase/ICEWS05-15_TeRDy_s1_valid.json|results/local/freqbase/ICEWS05-15_TeRDy_s1_test.json|results/local/freqbase/ICEWS05-15_TeRDy_s2_valid.json|results/local/freqbase/ICEWS05-15_TeRDy_s2_test.json
+A7,ICEWS05-15,TeRDy,Time only SD,0.0001,0.00014068587652543994,match,results/local/freqbase/ICEWS05-15_TeRDy_valid.json|results/local/freqbase/ICEWS05-15_TeRDy_test.json|results/local/freqbase/ICEWS05-15_TeRDy_s1_valid.json|results/local/freqbase/ICEWS05-15_TeRDy_s1_test.json|results/local/freqbase/ICEWS05-15_TeRDy_s2_valid.json|results/local/freqbase/ICEWS05-15_TeRDy_s2_test.json
+3,ICEWS05-15,TCompoundE,Queries,92184,92184.0,match,results/local/tce_paper/ICEWS05-15_s0_test_ranks.npz|results/local/tce_paper/ICEWS05-15_s1_test_ranks.npz|results/local/tce_paper/ICEWS05-15_s2_test_ranks.npz
+3,ICEWS05-15,TCompoundE,Backbone,0.6923,0.6922577211265507,match,results/local/tce_paper/ICEWS05-15_s0_test_ranks.npz|results/local/tce_paper/ICEWS05-15_s1_test_ranks.npz|results/local/tce_paper/ICEWS05-15_s2_test_ranks.npz
+3,ICEWS05-15,TCompoundE,+CP,0.6975,0.697506145581364,match,results/local/tce_paper/ICEWS05-15_s0_test_ranks.npz|results/local/tce_paper/ICEWS05-15_s1_test_ranks.npz|results/local/tce_paper/ICEWS05-15_s2_test_ranks.npz
+3,ICEWS05-15,TCompoundE,+DR,0.6951,0.6951163044054051,match,results/local/tce_paper/ICEWS05-15_s0_test_ranks.npz|results/local/tce_paper/ICEWS05-15_s1_test_ranks.npz|results/local/tce_paper/ICEWS05-15_s2_test_ranks.npz
+3,ICEWS05-15,TCompoundE,DSR,0.6995,0.6995077400403135,match,results/local/tce_paper/ICEWS05-15_s0_test_ranks.npz|results/local/tce_paper/ICEWS05-15_s1_test_ranks.npz|results/local/tce_paper/ICEWS05-15_s2_test_ranks.npz
+3,ICEWS05-15,TCompoundE,Retrieval only,0.6703,0.6703142009844191,match,results/local/tce_paper/ICEWS05-15_s0_test_ranks.npz|results/local/tce_paper/ICEWS05-15_s1_test_ranks.npz|results/local/tce_paper/ICEWS05-15_s2_test_ranks.npz
+4,ICEWS05-15,TCompoundE,Backbone MRR,0.6923,0.6922577211265507,match,results/local/tce_paper/ICEWS05-15_s0_test_ranks.npz|results/local/tce_paper/ICEWS05-15_s1_test_ranks.npz|results/local/tce_paper/ICEWS05-15_s2_test_ranks.npz
+4,ICEWS05-15,TCompoundE,Backbone H@1,0.6129,0.6129082414880385,match,results/local/tce_paper/ICEWS05-15_s0_test_ranks.npz|results/local/tce_paper/ICEWS05-15_s1_test_ranks.npz|results/local/tce_paper/ICEWS05-15_s2_test_ranks.npz
+4,ICEWS05-15,TCompoundE,Backbone H@3,0.7412,0.7412168416789608,match,results/local/tce_paper/ICEWS05-15_s0_test_ranks.npz|results/local/tce_paper/ICEWS05-15_s1_test_ranks.npz|results/local/tce_paper/ICEWS05-15_s2_test_ranks.npz
+4,ICEWS05-15,TCompoundE,Backbone H@10,0.8373,0.8372674939975123,match,results/local/tce_paper/ICEWS05-15_s0_test_ranks.npz|results/local/tce_paper/ICEWS05-15_s1_test_ranks.npz|results/local/tce_paper/ICEWS05-15_s2_test_ranks.npz
+4,ICEWS05-15,TCompoundE,DSR MRR,0.6995,0.6995077400403135,match,results/local/tce_paper/ICEWS05-15_s0_test_ranks.npz|results/local/tce_paper/ICEWS05-15_s1_test_ranks.npz|results/local/tce_paper/ICEWS05-15_s2_test_ranks.npz
+4,ICEWS05-15,TCompoundE,DSR H@1,0.6199,0.6198653417802077,match,results/local/tce_paper/ICEWS05-15_s0_test_ranks.npz|results/local/tce_paper/ICEWS05-15_s1_test_ranks.npz|results/local/tce_paper/ICEWS05-15_s2_test_ranks.npz
+4,ICEWS05-15,TCompoundE,DSR H@3,0.7502,0.750249500998004,match,results/local/tce_paper/ICEWS05-15_s0_test_ranks.npz|results/local/tce_paper/ICEWS05-15_s1_test_ranks.npz|results/local/tce_paper/ICEWS05-15_s2_test_ranks.npz
+4,ICEWS05-15,TCompoundE,DSR H@10,0.8437,0.8437436720761374,match,results/local/tce_paper/ICEWS05-15_s0_test_ranks.npz|results/local/tce_paper/ICEWS05-15_s1_test_ranks.npz|results/local/tce_paper/ICEWS05-15_s2_test_ranks.npz
+A1,ICEWS05-15,TCompoundE,CP weight,0.200,0.02,difference,results/local/tce_paper/ICEWS05-15_s0_valid.json|results/local/tce_paper/ICEWS05-15_s0_test_ranks.npz
+A1,ICEWS05-15,TCompoundE,DR K,512,512.0,match,results/local/tce_paper/ICEWS05-15_s0_valid.json|results/local/tce_paper/ICEWS05-15_s0_test_ranks.npz
+A1,ICEWS05-15,TCompoundE,DR tau,0.05,0.05,match,results/local/tce_paper/ICEWS05-15_s0_valid.json|results/local/tce_paper/ICEWS05-15_s0_test_ranks.npz
+A1,ICEWS05-15,TCompoundE,DR weight,0.3,0.3,match,results/local/tce_paper/ICEWS05-15_s0_valid.json|results/local/tce_paper/ICEWS05-15_s0_test_ranks.npz
+A1,ICEWS05-15,TCompoundE,Joint K,512,512.0,match,results/local/tce_paper/ICEWS05-15_s0_valid.json|results/local/tce_paper/ICEWS05-15_s0_test_ranks.npz
+A1,ICEWS05-15,TCompoundE,Joint tau,0.05,0.05,match,results/local/tce_paper/ICEWS05-15_s0_valid.json|results/local/tce_paper/ICEWS05-15_s0_test_ranks.npz
+A1,ICEWS05-15,TCompoundE,Joint CP,0.020,0.02,match,results/local/tce_paper/ICEWS05-15_s0_valid.json|results/local/tce_paper/ICEWS05-15_s0_test_ranks.npz
+A1,ICEWS05-15,TCompoundE,Joint DR,0.3,0.3,match,results/local/tce_paper/ICEWS05-15_s0_valid.json|results/local/tce_paper/ICEWS05-15_s0_test_ranks.npz
+A1,ICEWS05-15,TCompoundE,Pure K,128,128.0,match,results/local/tce_paper/ICEWS05-15_s0_valid.json|results/local/tce_paper/ICEWS05-15_s0_test_ranks.npz
+A1,ICEWS05-15,TCompoundE,Pure tau,0.10,0.1,match,results/local/tce_paper/ICEWS05-15_s0_valid.json|results/local/tce_paper/ICEWS05-15_s0_test_ranks.npz
+A2,ICEWS05-15,TCompoundE,Single gain,+0.002002,0.0020015944589494294,match,results/local/tce_paper/ICEWS05-15_s0_test_ranks.npz|results/local/tce_paper/ICEWS05-15_s1_test_ranks.npz|results/local/tce_paper/ICEWS05-15_s2_test_ranks.npz
+A2,ICEWS05-15,TCompoundE,Single SD,0.000199,0.00019811808941191272,difference,results/local/tce_paper/ICEWS05-15_s0_test_ranks.npz|results/local/tce_paper/ICEWS05-15_s1_test_ranks.npz|results/local/tce_paper/ICEWS05-15_s2_test_ranks.npz
+A2,ICEWS05-15,TCompoundE,Base gain,+0.007250,0.007250018913762572,match,results/local/tce_paper/ICEWS05-15_s0_test_ranks.npz|results/local/tce_paper/ICEWS05-15_s1_test_ranks.npz|results/local/tce_paper/ICEWS05-15_s2_test_ranks.npz
+A2,ICEWS05-15,TCompoundE,Base SD,0.000139,0.00013834936668593643,difference,results/local/tce_paper/ICEWS05-15_s0_test_ranks.npz|results/local/tce_paper/ICEWS05-15_s1_test_ranks.npz|results/local/tce_paper/ICEWS05-15_s2_test_ranks.npz
+A2,ICEWS05-15,TCompoundE,Positive CIs,3,3.0,match,results/local/tce_paper/ICEWS05-15_s0_test_ranks.npz|results/local/tce_paper/ICEWS05-15_s1_test_ranks.npz|results/local/tce_paper/ICEWS05-15_s2_test_ranks.npz
+A2,ICEWS05-15,TCompoundE,Seeds,3,3.0,match,results/local/tce_paper/ICEWS05-15_s0_test_ranks.npz|results/local/tce_paper/ICEWS05-15_s1_test_ranks.npz|results/local/tce_paper/ICEWS05-15_s2_test_ranks.npz
+A2,ICEWS05-15,TCompoundE,Seed 0 lower,+0.001189,0.0013413607781693605,difference,results/local/tce_paper/ICEWS05-15_s0_test_ranks.npz|results/local/tce_paper/ICEWS05-15_s1_test_ranks.npz|results/local/tce_paper/ICEWS05-15_s2_test_ranks.npz
+A2,ICEWS05-15,TCompoundE,Seed 0 upper,+0.002699,0.0025251907455551338,difference,results/local/tce_paper/ICEWS05-15_s0_test_ranks.npz|results/local/tce_paper/ICEWS05-15_s1_test_ranks.npz|results/local/tce_paper/ICEWS05-15_s2_test_ranks.npz
+A3,ICEWS05-15,TCompoundE,tau 30,0.6990,0.6989738711935135,match,results/local/tce_paper/tau3/ICEWS05-15_TCompoundE_taucp30_test.json|results/local/tce_paper/tau3/ICEWS05-15_TCompoundE_taucp3_test_v2.json
+A3,ICEWS05-15,TCompoundE,tau 3,0.6916,0.6916243086770718,match,results/local/tce_paper/tau3/ICEWS05-15_TCompoundE_taucp30_test.json|results/local/tce_paper/tau3/ICEWS05-15_TCompoundE_taucp3_test_v2.json
+A3,ICEWS05-15,TCompoundE,Difference,-0.0073,-0.007349562516441699,match,results/local/tce_paper/tau3/ICEWS05-15_TCompoundE_taucp30_test.json|results/local/tce_paper/tau3/ICEWS05-15_TCompoundE_taucp3_test_v2.json
+A3,ICEWS05-15,TCompoundE,CP marginal,0.0000,0.0,match,results/local/tce_paper/tau3/ICEWS05-15_TCompoundE_taucp30_test.json|results/local/tce_paper/tau3/ICEWS05-15_TCompoundE_taucp3_test_v2.json
+A4,ICEWS05-15,TCompoundE,Queries,92184,92184.0,match,results/local/tce_paper/timing/ICEWS05-15_TCompoundE_stream.json
+A4,ICEWS05-15,TCompoundE,K,512,512.0,match,results/local/tce_paper/timing/ICEWS05-15_TCompoundE_stream.json
+A4,ICEWS05-15,TCompoundE,tau,0.05,0.05,match,results/local/tce_paper/timing/ICEWS05-15_TCompoundE_stream.json
+A4,ICEWS05-15,TCompoundE,Cache (s),1.12,1.12,match,results/local/tce_paper/timing/ICEWS05-15_TCompoundE_stream.json
+A4,ICEWS05-15,TCompoundE,Forward (s),4.63,4.63,match,results/local/tce_paper/timing/ICEWS05-15_TCompoundE_stream.json
+A4,ICEWS05-15,TCompoundE,Retrieval (s),71.65,71.65,match,results/local/tce_paper/timing/ICEWS05-15_TCompoundE_stream.json
+A4,ICEWS05-15,TCompoundE,CP (s),18.47,18.47,match,results/local/tce_paper/timing/ICEWS05-15_TCompoundE_stream.json
+A4,ICEWS05-15,TCompoundE,Fusion (s),12.74,12.74,match,results/local/tce_paper/timing/ICEWS05-15_TCompoundE_stream.json
+A4,ICEWS05-15,TCompoundE,Total (s),108.61,108.61,match,results/local/tce_paper/timing/ICEWS05-15_TCompoundE_stream.json
+A4,ICEWS05-15,TCompoundE,GPU peak (MiB),6780,6779.6,match,results/local/tce_paper/timing/ICEWS05-15_TCompoundE_stream.json
+A5,ICEWS05-15,TCompoundE,Seen queries,11732,11732.0,match,facts/ICEWS05-15.npz|results/local/tce_paper/ICEWS05-15_s0_test_ranks.npz|results/local/tce_paper/ICEWS05-15_s1_test_ranks.npz|results/local/tce_paper/ICEWS05-15_s2_test_ranks.npz
+A5,ICEWS05-15,TCompoundE,Seen gain,0.00567,0.0056688705890435296,match,facts/ICEWS05-15.npz|results/local/tce_paper/ICEWS05-15_s0_test_ranks.npz|results/local/tce_paper/ICEWS05-15_s1_test_ranks.npz|results/local/tce_paper/ICEWS05-15_s2_test_ranks.npz
+A5,ICEWS05-15,TCompoundE,Seen SD,0.00011,0.00010707366027226118,match,facts/ICEWS05-15.npz|results/local/tce_paper/ICEWS05-15_s0_test_ranks.npz|results/local/tce_paper/ICEWS05-15_s1_test_ranks.npz|results/local/tce_paper/ICEWS05-15_s2_test_ranks.npz
+A5,ICEWS05-15,TCompoundE,Unseen queries,80452,80452.0,match,facts/ICEWS05-15.npz|results/local/tce_paper/ICEWS05-15_s0_test_ranks.npz|results/local/tce_paper/ICEWS05-15_s1_test_ranks.npz|results/local/tce_paper/ICEWS05-15_s2_test_ranks.npz
+A5,ICEWS05-15,TCompoundE,Unseen gain,0.00748,0.0074805915800183085,match,facts/ICEWS05-15.npz|results/local/tce_paper/ICEWS05-15_s0_test_ranks.npz|results/local/tce_paper/ICEWS05-15_s1_test_ranks.npz|results/local/tce_paper/ICEWS05-15_s2_test_ranks.npz
+A5,ICEWS05-15,TCompoundE,Unseen SD,0.00017,0.0001732064872010066,match,facts/ICEWS05-15.npz|results/local/tce_paper/ICEWS05-15_s0_test_ranks.npz|results/local/tce_paper/ICEWS05-15_s1_test_ranks.npz|results/local/tce_paper/ICEWS05-15_s2_test_ranks.npz
+A5,ICEWS05-15,TCompoundE,Unseen share (%),90.0,90.04414098366112,match,facts/ICEWS05-15.npz|results/local/tce_paper/ICEWS05-15_s0_test_ranks.npz|results/local/tce_paper/ICEWS05-15_s1_test_ranks.npz|results/local/tce_paper/ICEWS05-15_s2_test_ranks.npz
+A6,ICEWS05-15,TCompoundE,K,512,512.0,match,results/local/tce_paper/iso_valid_summary.json|results/local/tce_paper/iso_ICEWS05-15_s0.json|results/local/tce_paper/ICEWS05-15_s0_test_ranks.npz
+A6,ICEWS05-15,TCompoundE,tau,0.05,0.05,match,results/local/tce_paper/iso_valid_summary.json|results/local/tce_paper/iso_ICEWS05-15_s0.json|results/local/tce_paper/ICEWS05-15_s0_test_ranks.npz
+A6,ICEWS05-15,TCompoundE,DR weight,0.3,0.3,match,results/local/tce_paper/iso_valid_summary.json|results/local/tce_paper/iso_ICEWS05-15_s0.json|results/local/tce_paper/ICEWS05-15_s0_test_ranks.npz
+A6,ICEWS05-15,TCompoundE,CP weight,0.020,0.02,match,results/local/tce_paper/iso_valid_summary.json|results/local/tce_paper/iso_ICEWS05-15_s0.json|results/local/tce_paper/ICEWS05-15_s0_test_ranks.npz
+A6,ICEWS05-15,TCompoundE,VALID-1,+0.003939,0.003938506079630533,match,results/local/tce_paper/iso_valid_summary.json|results/local/tce_paper/iso_ICEWS05-15_s0.json|results/local/tce_paper/ICEWS05-15_s0_test_ranks.npz
+A6,ICEWS05-15,TCompoundE,VALID-2,+0.004658,0.004658268976145852,match,results/local/tce_paper/iso_valid_summary.json|results/local/tce_paper/iso_ICEWS05-15_s0.json|results/local/tce_paper/ICEWS05-15_s0_test_ranks.npz
+A6,ICEWS05-15,TCompoundE,TEST,+0.004665,0.004664856913941695,match,results/local/tce_paper/iso_valid_summary.json|results/local/tce_paper/iso_ICEWS05-15_s0.json|results/local/tce_paper/ICEWS05-15_s0_test_ranks.npz
+A7,ICEWS05-15,TCompoundE,Backbone,0.6923,0.6922577211265507,match,results/local/tce_paper/freq/ICEWS05-15_s0_valid.json|results/local/tce_paper/freq/ICEWS05-15_s0_test.json|results/local/tce_paper/freq/ICEWS05-15_s1_valid.json|results/local/tce_paper/freq/ICEWS05-15_s1_test.json|results/local/tce_paper/freq/ICEWS05-15_s2_valid.json|results/local/tce_paper/freq/ICEWS05-15_s2_test.json
+A7,ICEWS05-15,TCompoundE,Time + relation gain,+0.0052,0.005248424454813105,match,results/local/tce_paper/freq/ICEWS05-15_s0_valid.json|results/local/tce_paper/freq/ICEWS05-15_s0_test.json|results/local/tce_paper/freq/ICEWS05-15_s1_valid.json|results/local/tce_paper/freq/ICEWS05-15_s1_test.json|results/local/tce_paper/freq/ICEWS05-15_s2_valid.json|results/local/tce_paper/freq/ICEWS05-15_s2_test.json
+A7,ICEWS05-15,TCompoundE,Time + relation SD,0.0002,0.00015831897727889646,match,results/local/tce_paper/freq/ICEWS05-15_s0_valid.json|results/local/tce_paper/freq/ICEWS05-15_s0_test.json|results/local/tce_paper/freq/ICEWS05-15_s1_valid.json|results/local/tce_paper/freq/ICEWS05-15_s1_test.json|results/local/tce_paper/freq/ICEWS05-15_s2_valid.json|results/local/tce_paper/freq/ICEWS05-15_s2_test.json
+A7,ICEWS05-15,TCompoundE,Frequency gain,+0.0010,0.0010404103309866002,match,results/local/tce_paper/freq/ICEWS05-15_s0_valid.json|results/local/tce_paper/freq/ICEWS05-15_s0_test.json|results/local/tce_paper/freq/ICEWS05-15_s1_valid.json|results/local/tce_paper/freq/ICEWS05-15_s1_test.json|results/local/tce_paper/freq/ICEWS05-15_s2_valid.json|results/local/tce_paper/freq/ICEWS05-15_s2_test.json
+A7,ICEWS05-15,TCompoundE,Frequency SD,0.0003,0.0002652149894125386,match,results/local/tce_paper/freq/ICEWS05-15_s0_valid.json|results/local/tce_paper/freq/ICEWS05-15_s0_test.json|results/local/tce_paper/freq/ICEWS05-15_s1_valid.json|results/local/tce_paper/freq/ICEWS05-15_s1_test.json|results/local/tce_paper/freq/ICEWS05-15_s2_valid.json|results/local/tce_paper/freq/ICEWS05-15_s2_test.json
+A7,ICEWS05-15,TCompoundE,Frequency + relation gain,+0.0019,0.0019276264279624773,match,results/local/tce_paper/freq/ICEWS05-15_s0_valid.json|results/local/tce_paper/freq/ICEWS05-15_s0_test.json|results/local/tce_paper/freq/ICEWS05-15_s1_valid.json|results/local/tce_paper/freq/ICEWS05-15_s1_test.json|results/local/tce_paper/freq/ICEWS05-15_s2_valid.json|results/local/tce_paper/freq/ICEWS05-15_s2_test.json
+A7,ICEWS05-15,TCompoundE,Frequency + relation SD,0.0003,0.0002819379922308957,match,results/local/tce_paper/freq/ICEWS05-15_s0_valid.json|results/local/tce_paper/freq/ICEWS05-15_s0_test.json|results/local/tce_paper/freq/ICEWS05-15_s1_valid.json|results/local/tce_paper/freq/ICEWS05-15_s1_test.json|results/local/tce_paper/freq/ICEWS05-15_s2_valid.json|results/local/tce_paper/freq/ICEWS05-15_s2_test.json
+A7,ICEWS05-15,TCompoundE,Time only gain,+0.0039,0.0038775281285915084,match,results/local/tce_paper/freq/ICEWS05-15_s0_valid.json|results/local/tce_paper/freq/ICEWS05-15_s0_test.json|results/local/tce_paper/freq/ICEWS05-15_s1_valid.json|results/local/tce_paper/freq/ICEWS05-15_s1_test.json|results/local/tce_paper/freq/ICEWS05-15_s2_valid.json|results/local/tce_paper/freq/ICEWS05-15_s2_test.json
+A7,ICEWS05-15,TCompoundE,Time only SD,0.0002,0.0002028778446976907,match,results/local/tce_paper/freq/ICEWS05-15_s0_valid.json|results/local/tce_paper/freq/ICEWS05-15_s0_test.json|results/local/tce_paper/freq/ICEWS05-15_s1_valid.json|results/local/tce_paper/freq/ICEWS05-15_s1_test.json|results/local/tce_paper/freq/ICEWS05-15_s2_valid.json|results/local/tce_paper/freq/ICEWS05-15_s2_test.json
+3,GDELT_DCLEAN,TeRDy,Queries,504718,504718.0,match,results/local/dclean_full/TeRDy_test_ranks.npz|results/local/dclean_full/TeRDy_s1_test_ranks.npz|results/local/dclean_full/TeRDy_s2_test_ranks.npz
+3,GDELT_DCLEAN,TeRDy,Backbone,0.3309,0.33087350987290315,match,results/local/dclean_full/TeRDy_test_ranks.npz|results/local/dclean_full/TeRDy_s1_test_ranks.npz|results/local/dclean_full/TeRDy_s2_test_ranks.npz
+3,GDELT_DCLEAN,TeRDy,+CP,0.3480,0.34795969563660806,match,results/local/dclean_full/TeRDy_test_ranks.npz|results/local/dclean_full/TeRDy_s1_test_ranks.npz|results/local/dclean_full/TeRDy_s2_test_ranks.npz
+3,GDELT_DCLEAN,TeRDy,+DR,0.4022,0.40219737807803907,match,results/local/dclean_full/TeRDy_test_ranks.npz|results/local/dclean_full/TeRDy_s1_test_ranks.npz|results/local/dclean_full/TeRDy_s2_test_ranks.npz
+3,GDELT_DCLEAN,TeRDy,DSR,0.4137,0.41372402573850214,match,results/local/dclean_full/TeRDy_test_ranks.npz|results/local/dclean_full/TeRDy_s1_test_ranks.npz|results/local/dclean_full/TeRDy_s2_test_ranks.npz
+3,GDELT_DCLEAN,TeRDy,Retrieval only,0.4049,0.40493781222462183,match,results/local/dclean_full/TeRDy_test_ranks.npz|results/local/dclean_full/TeRDy_s1_test_ranks.npz|results/local/dclean_full/TeRDy_s2_test_ranks.npz
+4,GDELT_DCLEAN,TeRDy,Backbone MRR,0.3309,0.33087350987290315,match,results/local/dclean_full/TeRDy_test_ranks.npz|results/local/dclean_full/TeRDy_s1_test_ranks.npz|results/local/dclean_full/TeRDy_s2_test_ranks.npz
+4,GDELT_DCLEAN,TeRDy,Backbone H@1,0.2511,0.2510557050339662,match,results/local/dclean_full/TeRDy_test_ranks.npz|results/local/dclean_full/TeRDy_s1_test_ranks.npz|results/local/dclean_full/TeRDy_s2_test_ranks.npz
+4,GDELT_DCLEAN,TeRDy,Backbone H@3,0.3596,0.3596364702665647,match,results/local/dclean_full/TeRDy_test_ranks.npz|results/local/dclean_full/TeRDy_s1_test_ranks.npz|results/local/dclean_full/TeRDy_s2_test_ranks.npz
+4,GDELT_DCLEAN,TeRDy,Backbone H@10,0.4733,0.47330060218445413,match,results/local/dclean_full/TeRDy_test_ranks.npz|results/local/dclean_full/TeRDy_s1_test_ranks.npz|results/local/dclean_full/TeRDy_s2_test_ranks.npz
+4,GDELT_DCLEAN,TeRDy,DSR MRR,0.4137,0.41372402573850214,match,results/local/dclean_full/TeRDy_test_ranks.npz|results/local/dclean_full/TeRDy_s1_test_ranks.npz|results/local/dclean_full/TeRDy_s2_test_ranks.npz
+4,GDELT_DCLEAN,TeRDy,DSR H@1,0.3136,0.313567840523487,match,results/local/dclean_full/TeRDy_test_ranks.npz|results/local/dclean_full/TeRDy_s1_test_ranks.npz|results/local/dclean_full/TeRDy_s2_test_ranks.npz
+4,GDELT_DCLEAN,TeRDy,DSR H@3,0.4577,0.45772160559626035,match,results/local/dclean_full/TeRDy_test_ranks.npz|results/local/dclean_full/TeRDy_s1_test_ranks.npz|results/local/dclean_full/TeRDy_s2_test_ranks.npz
+4,GDELT_DCLEAN,TeRDy,DSR H@10,0.6031,0.6030806641860735,match,results/local/dclean_full/TeRDy_test_ranks.npz|results/local/dclean_full/TeRDy_s1_test_ranks.npz|results/local/dclean_full/TeRDy_s2_test_ranks.npz
+A1,GDELT_DCLEAN,TeRDy,CP weight,5.000,0.5,difference,results/local/dclean_full/TeRDy_valid.json|results/local/dclean_full/TeRDy_test_ranks.npz
+A1,GDELT_DCLEAN,TeRDy,DR K,512,512.0,match,results/local/dclean_full/TeRDy_valid.json|results/local/dclean_full/TeRDy_test_ranks.npz
+A1,GDELT_DCLEAN,TeRDy,DR tau,0.10,0.1,match,results/local/dclean_full/TeRDy_valid.json|results/local/dclean_full/TeRDy_test_ranks.npz
+A1,GDELT_DCLEAN,TeRDy,DR weight,10,40.0,difference,results/local/dclean_full/TeRDy_valid.json|results/local/dclean_full/TeRDy_test_ranks.npz
+A1,GDELT_DCLEAN,TeRDy,Joint K,256,256.0,match,results/local/dclean_full/TeRDy_valid.json|results/local/dclean_full/TeRDy_test_ranks.npz
+A1,GDELT_DCLEAN,TeRDy,Joint tau,0.10,0.1,match,results/local/dclean_full/TeRDy_valid.json|results/local/dclean_full/TeRDy_test_ranks.npz
+A1,GDELT_DCLEAN,TeRDy,Joint CP,5.000,5.0,match,results/local/dclean_full/TeRDy_valid.json|results/local/dclean_full/TeRDy_test_ranks.npz
+A1,GDELT_DCLEAN,TeRDy,Joint DR,10,10.0,match,results/local/dclean_full/TeRDy_valid.json|results/local/dclean_full/TeRDy_test_ranks.npz
+A1,GDELT_DCLEAN,TeRDy,Pure K,256,128.0,difference,results/local/dclean_full/TeRDy_valid.json|results/local/dclean_full/TeRDy_test_ranks.npz
+A1,GDELT_DCLEAN,TeRDy,Pure tau,0.05,0.1,difference,results/local/dclean_full/TeRDy_valid.json|results/local/dclean_full/TeRDy_test_ranks.npz
+A2,GDELT_DCLEAN,TeRDy,Single gain,+0.008786,0.00878621351388037,match,results/local/dclean_full/TeRDy_test_ranks.npz|results/local/dclean_full/TeRDy_s1_test_ranks.npz|results/local/dclean_full/TeRDy_s2_test_ranks.npz
+A2,GDELT_DCLEAN,TeRDy,Single SD,0.000039,3.954801958783351e-05,difference,results/local/dclean_full/TeRDy_test_ranks.npz|results/local/dclean_full/TeRDy_s1_test_ranks.npz|results/local/dclean_full/TeRDy_s2_test_ranks.npz
+A2,GDELT_DCLEAN,TeRDy,Base gain,+0.082851,0.08285051586559901,match,results/local/dclean_full/TeRDy_test_ranks.npz|results/local/dclean_full/TeRDy_s1_test_ranks.npz|results/local/dclean_full/TeRDy_s2_test_ranks.npz
+A2,GDELT_DCLEAN,TeRDy,Base SD,0.000605,0.0006045490425887063,match,results/local/dclean_full/TeRDy_test_ranks.npz|results/local/dclean_full/TeRDy_s1_test_ranks.npz|results/local/dclean_full/TeRDy_s2_test_ranks.npz
+A2,GDELT_DCLEAN,TeRDy,Positive CIs,3,3.0,match,results/local/dclean_full/TeRDy_test_ranks.npz|results/local/dclean_full/TeRDy_s1_test_ranks.npz|results/local/dclean_full/TeRDy_s2_test_ranks.npz
+A2,GDELT_DCLEAN,TeRDy,Seeds,3,3.0,match,results/local/dclean_full/TeRDy_test_ranks.npz|results/local/dclean_full/TeRDy_s1_test_ranks.npz|results/local/dclean_full/TeRDy_s2_test_ranks.npz
+A2,GDELT_DCLEAN,TeRDy,Seed 0 lower,+0.008340,0.008374082316755037,difference,results/local/dclean_full/TeRDy_test_ranks.npz|results/local/dclean_full/TeRDy_s1_test_ranks.npz|results/local/dclean_full/TeRDy_s2_test_ranks.npz
+A2,GDELT_DCLEAN,TeRDy,Seed 0 upper,+0.009299,0.009288029652993277,difference,results/local/dclean_full/TeRDy_test_ranks.npz|results/local/dclean_full/TeRDy_s1_test_ranks.npz|results/local/dclean_full/TeRDy_s2_test_ranks.npz
+A3,GDELT_DCLEAN,TeRDy,tau 30,0.4073,0.40729803025597816,match,results/local/clean/GDELT_TeRDy_test.json|results/local/tau3/GDELT_TeRDy_test.json
+A3,GDELT_DCLEAN,TeRDy,tau 3,0.4093,0.4092861032195467,match,results/local/clean/GDELT_TeRDy_test.json|results/local/tau3/GDELT_TeRDy_test.json
+A3,GDELT_DCLEAN,TeRDy,Difference,+0.0020,0.0019880729635685657,match,results/local/clean/GDELT_TeRDy_test.json|results/local/tau3/GDELT_TeRDy_test.json
+A3,GDELT_DCLEAN,TeRDy,CP marginal,+0.0140,0.014013192089116666,match,results/local/clean/GDELT_TeRDy_test.json|results/local/tau3/GDELT_TeRDy_test.json
+A4,GDELT_DCLEAN,TeRDy,Queries,31546,31546.0,match,results/local/timing/GDELT_TeRDy.json
+A4,GDELT_DCLEAN,TeRDy,K,256,256.0,match,results/local/timing/GDELT_TeRDy.json
+A4,GDELT_DCLEAN,TeRDy,tau,0.10,0.1,match,results/local/timing/GDELT_TeRDy.json
+A4,GDELT_DCLEAN,TeRDy,Cache (s),10.43,10.43,match,results/local/timing/GDELT_TeRDy.json
+A4,GDELT_DCLEAN,TeRDy,Forward (s),0.24,0.24,match,results/local/timing/GDELT_TeRDy.json
+A4,GDELT_DCLEAN,TeRDy,Retrieval (s),120.59,120.59,match,results/local/timing/GDELT_TeRDy.json
+A4,GDELT_DCLEAN,TeRDy,CP (s),3.62,3.62,match,results/local/timing/GDELT_TeRDy.json
+A4,GDELT_DCLEAN,TeRDy,Fusion (s),0.69,0.69,match,results/local/timing/GDELT_TeRDy.json
+A4,GDELT_DCLEAN,TeRDy,Total (s),135.57,135.57,match,results/local/timing/GDELT_TeRDy.json
+A4,GDELT_DCLEAN,TeRDy,GPU peak (MiB),8363,8363.2,match,results/local/timing/GDELT_TeRDy.json
+A5,GDELT_DCLEAN,TeRDy,Seen queries,363654,363654.0,match,facts/GDELT_DCLEAN.npz|results/local/dclean_full/TeRDy_test_ranks.npz|results/local/dclean_full/TeRDy_s1_test_ranks.npz|results/local/dclean_full/TeRDy_s2_test_ranks.npz
+A5,GDELT_DCLEAN,TeRDy,Seen gain,0.06963,0.06963506650229888,difference,facts/GDELT_DCLEAN.npz|results/local/dclean_full/TeRDy_test_ranks.npz|results/local/dclean_full/TeRDy_s1_test_ranks.npz|results/local/dclean_full/TeRDy_s2_test_ranks.npz
+A5,GDELT_DCLEAN,TeRDy,Seen SD,0.00060,0.0006080636131198061,difference,facts/GDELT_DCLEAN.npz|results/local/dclean_full/TeRDy_test_ranks.npz|results/local/dclean_full/TeRDy_s1_test_ranks.npz|results/local/dclean_full/TeRDy_s2_test_ranks.npz
+A5,GDELT_DCLEAN,TeRDy,Unseen queries,141064,141064.0,match,facts/GDELT_DCLEAN.npz|results/local/dclean_full/TeRDy_test_ranks.npz|results/local/dclean_full/TeRDy_s1_test_ranks.npz|results/local/dclean_full/TeRDy_s2_test_ranks.npz
+A5,GDELT_DCLEAN,TeRDy,Unseen gain,0.11692,0.11691910191704757,match,facts/GDELT_DCLEAN.npz|results/local/dclean_full/TeRDy_test_ranks.npz|results/local/dclean_full/TeRDy_s1_test_ranks.npz|results/local/dclean_full/TeRDy_s2_test_ranks.npz
+A5,GDELT_DCLEAN,TeRDy,Unseen SD,0.00099,0.0009958634311529283,difference,facts/GDELT_DCLEAN.npz|results/local/dclean_full/TeRDy_test_ranks.npz|results/local/dclean_full/TeRDy_s1_test_ranks.npz|results/local/dclean_full/TeRDy_s2_test_ranks.npz
+A5,GDELT_DCLEAN,TeRDy,Unseen share (%),39.4,39.442062309774926,match,facts/GDELT_DCLEAN.npz|results/local/dclean_full/TeRDy_test_ranks.npz|results/local/dclean_full/TeRDy_s1_test_ranks.npz|results/local/dclean_full/TeRDy_s2_test_ranks.npz
+A6,GDELT_DCLEAN,TeRDy,K,256,256.0,match,results/local/review/isolation.json|results/local/clean_e2/GDELT_dclean_TeRDy_locked2.json
+A6,GDELT_DCLEAN,TeRDy,tau,0.10,0.1,match,results/local/review/isolation.json|results/local/clean_e2/GDELT_dclean_TeRDy_locked2.json
+A6,GDELT_DCLEAN,TeRDy,DR weight,10,10.0,match,results/local/review/isolation.json|results/local/clean_e2/GDELT_dclean_TeRDy_locked2.json
+A6,GDELT_DCLEAN,TeRDy,CP weight,5.000,5.0,match,results/local/review/isolation.json|results/local/clean_e2/GDELT_dclean_TeRDy_locked2.json
+A6,GDELT_DCLEAN,TeRDy,VALID-1,+0.014580,0.014580105894406392,match,results/local/review/isolation.json|results/local/clean_e2/GDELT_dclean_TeRDy_locked2.json
+A6,GDELT_DCLEAN,TeRDy,VALID-2,+0.011354,0.011354129480042718,match,results/local/review/isolation.json|results/local/clean_e2/GDELT_dclean_TeRDy_locked2.json
+A6,GDELT_DCLEAN,TeRDy,TEST,+0.012694,0.012693733980910005,match,results/local/review/isolation.json|results/local/clean_e2/GDELT_dclean_TeRDy_locked2.json
+A7,GDELT_DCLEAN,TeRDy,Backbone,0.3275,0.32748319885305427,match,results/local/freqbase/GDELT_TeRDy_valid.json|results/local/freqbase/GDELT_TeRDy_test.json|results/local/freqbase/GDELT_TeRDy_s1_valid.json|results/local/freqbase/GDELT_TeRDy_s1_test.json|results/local/freqbase/GDELT_TeRDy_s2_valid.json|results/local/freqbase/GDELT_TeRDy_s2_test.json
+A7,GDELT_DCLEAN,TeRDy,Time + relation gain,+0.0171,0.017147483933268665,match,results/local/freqbase/GDELT_TeRDy_valid.json|results/local/freqbase/GDELT_TeRDy_test.json|results/local/freqbase/GDELT_TeRDy_s1_valid.json|results/local/freqbase/GDELT_TeRDy_s1_test.json|results/local/freqbase/GDELT_TeRDy_s2_valid.json|results/local/freqbase/GDELT_TeRDy_s2_test.json
+A7,GDELT_DCLEAN,TeRDy,Time + relation SD,0.0007,0.0006885127359928312,match,results/local/freqbase/GDELT_TeRDy_valid.json|results/local/freqbase/GDELT_TeRDy_test.json|results/local/freqbase/GDELT_TeRDy_s1_valid.json|results/local/freqbase/GDELT_TeRDy_s1_test.json|results/local/freqbase/GDELT_TeRDy_s2_valid.json|results/local/freqbase/GDELT_TeRDy_s2_test.json
+A7,GDELT_DCLEAN,TeRDy,Frequency gain,+0.0029,0.0029163679946656584,match,results/local/freqbase/GDELT_TeRDy_valid.json|results/local/freqbase/GDELT_TeRDy_test.json|results/local/freqbase/GDELT_TeRDy_s1_valid.json|results/local/freqbase/GDELT_TeRDy_s1_test.json|results/local/freqbase/GDELT_TeRDy_s2_valid.json|results/local/freqbase/GDELT_TeRDy_s2_test.json
+A7,GDELT_DCLEAN,TeRDy,Frequency SD,0.0002,0.00015320988256239577,match,results/local/freqbase/GDELT_TeRDy_valid.json|results/local/freqbase/GDELT_TeRDy_test.json|results/local/freqbase/GDELT_TeRDy_s1_valid.json|results/local/freqbase/GDELT_TeRDy_s1_test.json|results/local/freqbase/GDELT_TeRDy_s2_valid.json|results/local/freqbase/GDELT_TeRDy_s2_test.json
+A7,GDELT_DCLEAN,TeRDy,Frequency + relation gain,+0.0099,0.009898711450369227,match,results/local/freqbase/GDELT_TeRDy_valid.json|results/local/freqbase/GDELT_TeRDy_test.json|results/local/freqbase/GDELT_TeRDy_s1_valid.json|results/local/freqbase/GDELT_TeRDy_s1_test.json|results/local/freqbase/GDELT_TeRDy_s2_valid.json|results/local/freqbase/GDELT_TeRDy_s2_test.json
+A7,GDELT_DCLEAN,TeRDy,Frequency + relation SD,0.0007,0.000718587064295251,match,results/local/freqbase/GDELT_TeRDy_valid.json|results/local/freqbase/GDELT_TeRDy_test.json|results/local/freqbase/GDELT_TeRDy_s1_valid.json|results/local/freqbase/GDELT_TeRDy_s1_test.json|results/local/freqbase/GDELT_TeRDy_s2_valid.json|results/local/freqbase/GDELT_TeRDy_s2_test.json
+A7,GDELT_DCLEAN,TeRDy,Time only gain,+0.0051,0.005060051668205723,match,results/local/freqbase/GDELT_TeRDy_valid.json|results/local/freqbase/GDELT_TeRDy_test.json|results/local/freqbase/GDELT_TeRDy_s1_valid.json|results/local/freqbase/GDELT_TeRDy_s1_test.json|results/local/freqbase/GDELT_TeRDy_s2_valid.json|results/local/freqbase/GDELT_TeRDy_s2_test.json
+A7,GDELT_DCLEAN,TeRDy,Time only SD,0.0007,0.0006686463178332967,match,results/local/freqbase/GDELT_TeRDy_valid.json|results/local/freqbase/GDELT_TeRDy_test.json|results/local/freqbase/GDELT_TeRDy_s1_valid.json|results/local/freqbase/GDELT_TeRDy_s1_test.json|results/local/freqbase/GDELT_TeRDy_s2_valid.json|results/local/freqbase/GDELT_TeRDy_s2_test.json
+3,GDELT_DCLEAN,TCompoundE,Queries,504718,504718.0,match,results/local/tce_paper/GDELT_DCLEAN_s0_test_ranks.npz|results/local/tce_paper/GDELT_DCLEAN_s1_test_ranks.npz|results/local/tce_paper/GDELT_DCLEAN_s2_test_ranks.npz
+3,GDELT_DCLEAN,TCompoundE,Backbone,0.2863,0.2862912382739728,match,results/local/tce_paper/GDELT_DCLEAN_s0_test_ranks.npz|results/local/tce_paper/GDELT_DCLEAN_s1_test_ranks.npz|results/local/tce_paper/GDELT_DCLEAN_s2_test_ranks.npz
+3,GDELT_DCLEAN,TCompoundE,+CP,0.2978,0.2977669530049094,match,results/local/tce_paper/GDELT_DCLEAN_s0_test_ranks.npz|results/local/tce_paper/GDELT_DCLEAN_s1_test_ranks.npz|results/local/tce_paper/GDELT_DCLEAN_s2_test_ranks.npz
+3,GDELT_DCLEAN,TCompoundE,+DR,0.4022,0.40221004964277823,match,results/local/tce_paper/GDELT_DCLEAN_s0_test_ranks.npz|results/local/tce_paper/GDELT_DCLEAN_s1_test_ranks.npz|results/local/tce_paper/GDELT_DCLEAN_s2_test_ranks.npz
+3,GDELT_DCLEAN,TCompoundE,DSR,0.4114,0.4113743407093034,match,results/local/tce_paper/GDELT_DCLEAN_s0_test_ranks.npz|results/local/tce_paper/GDELT_DCLEAN_s1_test_ranks.npz|results/local/tce_paper/GDELT_DCLEAN_s2_test_ranks.npz
+3,GDELT_DCLEAN,TCompoundE,Retrieval only,0.4055,0.4054741547327739,match,results/local/tce_paper/GDELT_DCLEAN_s0_test_ranks.npz|results/local/tce_paper/GDELT_DCLEAN_s1_test_ranks.npz|results/local/tce_paper/GDELT_DCLEAN_s2_test_ranks.npz
+4,GDELT_DCLEAN,TCompoundE,Backbone MRR,0.2863,0.2862912382739728,match,results/local/tce_paper/GDELT_DCLEAN_s0_test_ranks.npz|results/local/tce_paper/GDELT_DCLEAN_s1_test_ranks.npz|results/local/tce_paper/GDELT_DCLEAN_s2_test_ranks.npz
+4,GDELT_DCLEAN,TCompoundE,Backbone H@1,0.1925,0.19252995402052897,match,results/local/tce_paper/GDELT_DCLEAN_s0_test_ranks.npz|results/local/tce_paper/GDELT_DCLEAN_s1_test_ranks.npz|results/local/tce_paper/GDELT_DCLEAN_s2_test_ranks.npz
+4,GDELT_DCLEAN,TCompoundE,Backbone H@3,0.3191,0.319104925919028,match,results/local/tce_paper/GDELT_DCLEAN_s0_test_ranks.npz|results/local/tce_paper/GDELT_DCLEAN_s1_test_ranks.npz|results/local/tce_paper/GDELT_DCLEAN_s2_test_ranks.npz
+4,GDELT_DCLEAN,TCompoundE,Backbone H@10,0.4665,0.4665450145757961,match,results/local/tce_paper/GDELT_DCLEAN_s0_test_ranks.npz|results/local/tce_paper/GDELT_DCLEAN_s1_test_ranks.npz|results/local/tce_paper/GDELT_DCLEAN_s2_test_ranks.npz
+4,GDELT_DCLEAN,TCompoundE,DSR MRR,0.4114,0.4113743407093034,match,results/local/tce_paper/GDELT_DCLEAN_s0_test_ranks.npz|results/local/tce_paper/GDELT_DCLEAN_s1_test_ranks.npz|results/local/tce_paper/GDELT_DCLEAN_s2_test_ranks.npz
+4,GDELT_DCLEAN,TCompoundE,DSR H@1,0.3099,0.30987204736110063,match,results/local/tce_paper/GDELT_DCLEAN_s0_test_ranks.npz|results/local/tce_paper/GDELT_DCLEAN_s1_test_ranks.npz|results/local/tce_paper/GDELT_DCLEAN_s2_test_ranks.npz
+4,GDELT_DCLEAN,TCompoundE,DSR H@3,0.4568,0.45678907165321353,match,results/local/tce_paper/GDELT_DCLEAN_s0_test_ranks.npz|results/local/tce_paper/GDELT_DCLEAN_s1_test_ranks.npz|results/local/tce_paper/GDELT_DCLEAN_s2_test_ranks.npz
+4,GDELT_DCLEAN,TCompoundE,DSR H@10,0.6019,0.6018581993641333,match,results/local/tce_paper/GDELT_DCLEAN_s0_test_ranks.npz|results/local/tce_paper/GDELT_DCLEAN_s1_test_ranks.npz|results/local/tce_paper/GDELT_DCLEAN_s2_test_ranks.npz
+A1,GDELT_DCLEAN,TCompoundE,CP weight,5.000,0.5,difference,results/local/tce_paper/GDELT_DCLEAN_s0_valid.json|results/local/tce_paper/GDELT_DCLEAN_s0_test_ranks.npz
+A1,GDELT_DCLEAN,TCompoundE,DR K,512,512.0,match,results/local/tce_paper/GDELT_DCLEAN_s0_valid.json|results/local/tce_paper/GDELT_DCLEAN_s0_test_ranks.npz
+A1,GDELT_DCLEAN,TCompoundE,DR tau,0.05,0.1,difference,results/local/tce_paper/GDELT_DCLEAN_s0_valid.json|results/local/tce_paper/GDELT_DCLEAN_s0_test_ranks.npz
+A1,GDELT_DCLEAN,TCompoundE,DR weight,3,40.0,difference,results/local/tce_paper/GDELT_DCLEAN_s0_valid.json|results/local/tce_paper/GDELT_DCLEAN_s0_test_ranks.npz
+A1,GDELT_DCLEAN,TCompoundE,Joint K,512,512.0,match,results/local/tce_paper/GDELT_DCLEAN_s0_valid.json|results/local/tce_paper/GDELT_DCLEAN_s0_test_ranks.npz
+A1,GDELT_DCLEAN,TCompoundE,Joint tau,0.05,0.05,match,results/local/tce_paper/GDELT_DCLEAN_s0_valid.json|results/local/tce_paper/GDELT_DCLEAN_s0_test_ranks.npz
+A1,GDELT_DCLEAN,TCompoundE,Joint CP,5.000,5.0,match,results/local/tce_paper/GDELT_DCLEAN_s0_valid.json|results/local/tce_paper/GDELT_DCLEAN_s0_test_ranks.npz
+A1,GDELT_DCLEAN,TCompoundE,Joint DR,3,3.0,match,results/local/tce_paper/GDELT_DCLEAN_s0_valid.json|results/local/tce_paper/GDELT_DCLEAN_s0_test_ranks.npz
+A1,GDELT_DCLEAN,TCompoundE,Pure K,256,128.0,difference,results/local/tce_paper/GDELT_DCLEAN_s0_valid.json|results/local/tce_paper/GDELT_DCLEAN_s0_test_ranks.npz
+A1,GDELT_DCLEAN,TCompoundE,Pure tau,0.05,0.1,difference,results/local/tce_paper/GDELT_DCLEAN_s0_valid.json|results/local/tce_paper/GDELT_DCLEAN_s0_test_ranks.npz
+A2,GDELT_DCLEAN,TCompoundE,Single gain,+0.005900,0.005900185976529526,match,results/local/tce_paper/GDELT_DCLEAN_s0_test_ranks.npz|results/local/tce_paper/GDELT_DCLEAN_s1_test_ranks.npz|results/local/tce_paper/GDELT_DCLEAN_s2_test_ranks.npz
+A2,GDELT_DCLEAN,TCompoundE,Single SD,0.000203,0.00020285721265252146,match,results/local/tce_paper/GDELT_DCLEAN_s0_test_ranks.npz|results/local/tce_paper/GDELT_DCLEAN_s1_test_ranks.npz|results/local/tce_paper/GDELT_DCLEAN_s2_test_ranks.npz
+A2,GDELT_DCLEAN,TCompoundE,Base gain,+0.125083,0.12508310243533063,match,results/local/tce_paper/GDELT_DCLEAN_s0_test_ranks.npz|results/local/tce_paper/GDELT_DCLEAN_s1_test_ranks.npz|results/local/tce_paper/GDELT_DCLEAN_s2_test_ranks.npz
+A2,GDELT_DCLEAN,TCompoundE,Base SD,0.000527,0.0005273727558482205,match,results/local/tce_paper/GDELT_DCLEAN_s0_test_ranks.npz|results/local/tce_paper/GDELT_DCLEAN_s1_test_ranks.npz|results/local/tce_paper/GDELT_DCLEAN_s2_test_ranks.npz
+A2,GDELT_DCLEAN,TCompoundE,Positive CIs,3,3.0,match,results/local/tce_paper/GDELT_DCLEAN_s0_test_ranks.npz|results/local/tce_paper/GDELT_DCLEAN_s1_test_ranks.npz|results/local/tce_paper/GDELT_DCLEAN_s2_test_ranks.npz
+A2,GDELT_DCLEAN,TCompoundE,Seeds,3,3.0,match,results/local/tce_paper/GDELT_DCLEAN_s0_test_ranks.npz|results/local/tce_paper/GDELT_DCLEAN_s1_test_ranks.npz|results/local/tce_paper/GDELT_DCLEAN_s2_test_ranks.npz
+A2,GDELT_DCLEAN,TCompoundE,Seed 0 lower,+0.005267,0.005321203768974803,difference,results/local/tce_paper/GDELT_DCLEAN_s0_test_ranks.npz|results/local/tce_paper/GDELT_DCLEAN_s1_test_ranks.npz|results/local/tce_paper/GDELT_DCLEAN_s2_test_ranks.npz
+A2,GDELT_DCLEAN,TCompoundE,Seed 0 upper,+0.006569,0.006297559468783943,difference,results/local/tce_paper/GDELT_DCLEAN_s0_test_ranks.npz|results/local/tce_paper/GDELT_DCLEAN_s1_test_ranks.npz|results/local/tce_paper/GDELT_DCLEAN_s2_test_ranks.npz
+A3,GDELT_DCLEAN,TCompoundE,tau 30,0.4053,0.4053472739207253,match,results/local/tce_paper/tau3/GDELT_TCompoundE_taucp30_test.json|results/local/tce_paper/tau3/GDELT_TCompoundE_taucp3_test_v2.json
+A3,GDELT_DCLEAN,TCompoundE,tau 3,0.4073,0.40734086282246756,match,results/local/tce_paper/tau3/GDELT_TCompoundE_taucp30_test.json|results/local/tce_paper/tau3/GDELT_TCompoundE_taucp3_test_v2.json
+A3,GDELT_DCLEAN,TCompoundE,Difference,+0.0020,0.0019935889017422825,match,results/local/tce_paper/tau3/GDELT_TCompoundE_taucp30_test.json|results/local/tce_paper/tau3/GDELT_TCompoundE_taucp3_test_v2.json
+A3,GDELT_DCLEAN,TCompoundE,CP marginal,+0.0163,0.01627665343796253,match,results/local/tce_paper/tau3/GDELT_TCompoundE_taucp30_test.json|results/local/tce_paper/tau3/GDELT_TCompoundE_taucp3_test_v2.json
+A4,GDELT_DCLEAN,TCompoundE,Queries,31546,31546.0,match,results/local/tce_paper/timing/GDELT_TCompoundE_stream.json
+A4,GDELT_DCLEAN,TCompoundE,K,512,512.0,match,results/local/tce_paper/timing/GDELT_TCompoundE_stream.json
+A4,GDELT_DCLEAN,TCompoundE,tau,0.05,0.05,match,results/local/tce_paper/timing/GDELT_TCompoundE_stream.json
+A4,GDELT_DCLEAN,TCompoundE,Cache (s),4.75,4.75,match,results/local/tce_paper/timing/GDELT_TCompoundE_stream.json
+A4,GDELT_DCLEAN,TCompoundE,Forward (s),0.12,0.12,match,results/local/tce_paper/timing/GDELT_TCompoundE_stream.json
+A4,GDELT_DCLEAN,TCompoundE,Retrieval (s),103.07,103.07,match,results/local/tce_paper/timing/GDELT_TCompoundE_stream.json
+A4,GDELT_DCLEAN,TCompoundE,CP (s),2.37,2.37,match,results/local/tce_paper/timing/GDELT_TCompoundE_stream.json
+A4,GDELT_DCLEAN,TCompoundE,Fusion (s),0.43,0.43,match,results/local/tce_paper/timing/GDELT_TCompoundE_stream.json
+A4,GDELT_DCLEAN,TCompoundE,Total (s),110.74,110.74,match,results/local/tce_paper/timing/GDELT_TCompoundE_stream.json
+A4,GDELT_DCLEAN,TCompoundE,GPU peak (MiB),4303,4302.7,match,results/local/tce_paper/timing/GDELT_TCompoundE_stream.json
+A5,GDELT_DCLEAN,TCompoundE,Seen queries,363654,363654.0,match,facts/GDELT_DCLEAN.npz|results/local/tce_paper/GDELT_DCLEAN_s0_test_ranks.npz|results/local/tce_paper/GDELT_DCLEAN_s1_test_ranks.npz|results/local/tce_paper/GDELT_DCLEAN_s2_test_ranks.npz
+A5,GDELT_DCLEAN,TCompoundE,Seen gain,0.12968,0.12968325082698026,match,facts/GDELT_DCLEAN.npz|results/local/tce_paper/GDELT_DCLEAN_s0_test_ranks.npz|results/local/tce_paper/GDELT_DCLEAN_s1_test_ranks.npz|results/local/tce_paper/GDELT_DCLEAN_s2_test_ranks.npz
+A5,GDELT_DCLEAN,TCompoundE,Seen SD,0.00107,0.0010660563770110215,match,facts/GDELT_DCLEAN.npz|results/local/tce_paper/GDELT_DCLEAN_s0_test_ranks.npz|results/local/tce_paper/GDELT_DCLEAN_s1_test_ranks.npz|results/local/tce_paper/GDELT_DCLEAN_s2_test_ranks.npz
+A5,GDELT_DCLEAN,TCompoundE,Unseen queries,141064,141064.0,match,facts/GDELT_DCLEAN.npz|results/local/tce_paper/GDELT_DCLEAN_s0_test_ranks.npz|results/local/tce_paper/GDELT_DCLEAN_s1_test_ranks.npz|results/local/tce_paper/GDELT_DCLEAN_s2_test_ranks.npz
+A5,GDELT_DCLEAN,TCompoundE,Unseen gain,0.11322,0.11322421311405124,match,facts/GDELT_DCLEAN.npz|results/local/tce_paper/GDELT_DCLEAN_s0_test_ranks.npz|results/local/tce_paper/GDELT_DCLEAN_s1_test_ranks.npz|results/local/tce_paper/GDELT_DCLEAN_s2_test_ranks.npz
+A5,GDELT_DCLEAN,TCompoundE,Unseen SD,0.00096,0.0009572367146656153,match,facts/GDELT_DCLEAN.npz|results/local/tce_paper/GDELT_DCLEAN_s0_test_ranks.npz|results/local/tce_paper/GDELT_DCLEAN_s1_test_ranks.npz|results/local/tce_paper/GDELT_DCLEAN_s2_test_ranks.npz
+A5,GDELT_DCLEAN,TCompoundE,Unseen share (%),25.3,25.300085812258388,match,facts/GDELT_DCLEAN.npz|results/local/tce_paper/GDELT_DCLEAN_s0_test_ranks.npz|results/local/tce_paper/GDELT_DCLEAN_s1_test_ranks.npz|results/local/tce_paper/GDELT_DCLEAN_s2_test_ranks.npz
+A6,GDELT_DCLEAN,TCompoundE,K,512,512.0,match,results/local/tce_paper/iso_valid_summary.json|results/local/tce_paper/iso_GDELT_DCLEAN_s0.json|results/local/tce_paper/GDELT_DCLEAN_s0_test_ranks.npz
+A6,GDELT_DCLEAN,TCompoundE,tau,0.05,0.05,match,results/local/tce_paper/iso_valid_summary.json|results/local/tce_paper/iso_GDELT_DCLEAN_s0.json|results/local/tce_paper/GDELT_DCLEAN_s0_test_ranks.npz
+A6,GDELT_DCLEAN,TCompoundE,DR weight,3,3.0,match,results/local/tce_paper/iso_valid_summary.json|results/local/tce_paper/iso_GDELT_DCLEAN_s0.json|results/local/tce_paper/GDELT_DCLEAN_s0_test_ranks.npz
+A6,GDELT_DCLEAN,TCompoundE,CP weight,5.000,5.0,match,results/local/tce_paper/iso_valid_summary.json|results/local/tce_paper/iso_GDELT_DCLEAN_s0.json|results/local/tce_paper/GDELT_DCLEAN_s0_test_ranks.npz
+A6,GDELT_DCLEAN,TCompoundE,VALID-1,+0.013871,0.013870664283263834,match,results/local/tce_paper/iso_valid_summary.json|results/local/tce_paper/iso_GDELT_DCLEAN_s0.json|results/local/tce_paper/GDELT_DCLEAN_s0_test_ranks.npz
+A6,GDELT_DCLEAN,TCompoundE,VALID-2,+0.013956,0.013956107364034187,match,results/local/tce_paper/iso_valid_summary.json|results/local/tce_paper/iso_GDELT_DCLEAN_s0.json|results/local/tce_paper/GDELT_DCLEAN_s0_test_ranks.npz
+A6,GDELT_DCLEAN,TCompoundE,TEST,+0.014294,0.014293803288293327,match,results/local/tce_paper/iso_valid_summary.json|results/local/tce_paper/iso_GDELT_DCLEAN_s0.json|results/local/tce_paper/GDELT_DCLEAN_s0_test_ranks.npz
+A7,GDELT_DCLEAN,TCompoundE,Backbone,0.2835,0.2835171149836026,match,results/local/tce_paper/freq/GDELT_DCLEAN_s0_valid.json|results/local/tce_paper/freq/GDELT_DCLEAN_s0_test.json|results/local/tce_paper/freq/GDELT_DCLEAN_s1_valid.json|results/local/tce_paper/freq/GDELT_DCLEAN_s1_test.json|results/local/tce_paper/freq/GDELT_DCLEAN_s2_valid.json|results/local/tce_paper/freq/GDELT_DCLEAN_s2_test.json
+A7,GDELT_DCLEAN,TCompoundE,Time + relation gain,+0.0118,0.011761410498684677,match,results/local/tce_paper/freq/GDELT_DCLEAN_s0_valid.json|results/local/tce_paper/freq/GDELT_DCLEAN_s0_test.json|results/local/tce_paper/freq/GDELT_DCLEAN_s1_valid.json|results/local/tce_paper/freq/GDELT_DCLEAN_s1_test.json|results/local/tce_paper/freq/GDELT_DCLEAN_s2_valid.json|results/local/tce_paper/freq/GDELT_DCLEAN_s2_test.json
+A7,GDELT_DCLEAN,TCompoundE,Time + relation SD,0.0006,0.0006225054465386785,match,results/local/tce_paper/freq/GDELT_DCLEAN_s0_valid.json|results/local/tce_paper/freq/GDELT_DCLEAN_s0_test.json|results/local/tce_paper/freq/GDELT_DCLEAN_s1_valid.json|results/local/tce_paper/freq/GDELT_DCLEAN_s1_test.json|results/local/tce_paper/freq/GDELT_DCLEAN_s2_valid.json|results/local/tce_paper/freq/GDELT_DCLEAN_s2_test.json
+A7,GDELT_DCLEAN,TCompoundE,Frequency gain,+0.0006,0.0005721240996180802,match,results/local/tce_paper/freq/GDELT_DCLEAN_s0_valid.json|results/local/tce_paper/freq/GDELT_DCLEAN_s0_test.json|results/local/tce_paper/freq/GDELT_DCLEAN_s1_valid.json|results/local/tce_paper/freq/GDELT_DCLEAN_s1_test.json|results/local/tce_paper/freq/GDELT_DCLEAN_s2_valid.json|results/local/tce_paper/freq/GDELT_DCLEAN_s2_test.json
+A7,GDELT_DCLEAN,TCompoundE,Frequency SD,0.0003,0.0003278076530809745,match,results/local/tce_paper/freq/GDELT_DCLEAN_s0_valid.json|results/local/tce_paper/freq/GDELT_DCLEAN_s0_test.json|results/local/tce_paper/freq/GDELT_DCLEAN_s1_valid.json|results/local/tce_paper/freq/GDELT_DCLEAN_s1_test.json|results/local/tce_paper/freq/GDELT_DCLEAN_s2_valid.json|results/local/tce_paper/freq/GDELT_DCLEAN_s2_test.json
+A7,GDELT_DCLEAN,TCompoundE,Frequency + relation gain,+0.0043,0.0042769674490171035,match,results/local/tce_paper/freq/GDELT_DCLEAN_s0_valid.json|results/local/tce_paper/freq/GDELT_DCLEAN_s0_test.json|results/local/tce_paper/freq/GDELT_DCLEAN_s1_valid.json|results/local/tce_paper/freq/GDELT_DCLEAN_s1_test.json|results/local/tce_paper/freq/GDELT_DCLEAN_s2_valid.json|results/local/tce_paper/freq/GDELT_DCLEAN_s2_test.json
+A7,GDELT_DCLEAN,TCompoundE,Frequency + relation SD,0.0001,9.375831578347118e-05,match,results/local/tce_paper/freq/GDELT_DCLEAN_s0_valid.json|results/local/tce_paper/freq/GDELT_DCLEAN_s0_test.json|results/local/tce_paper/freq/GDELT_DCLEAN_s1_valid.json|results/local/tce_paper/freq/GDELT_DCLEAN_s1_test.json|results/local/tce_paper/freq/GDELT_DCLEAN_s2_valid.json|results/local/tce_paper/freq/GDELT_DCLEAN_s2_test.json
+A7,GDELT_DCLEAN,TCompoundE,Time only gain,+0.0019,0.0018869626174224756,match,results/local/tce_paper/freq/GDELT_DCLEAN_s0_valid.json|results/local/tce_paper/freq/GDELT_DCLEAN_s0_test.json|results/local/tce_paper/freq/GDELT_DCLEAN_s1_valid.json|results/local/tce_paper/freq/GDELT_DCLEAN_s1_test.json|results/local/tce_paper/freq/GDELT_DCLEAN_s2_valid.json|results/local/tce_paper/freq/GDELT_DCLEAN_s2_test.json
+A7,GDELT_DCLEAN,TCompoundE,Time only SD,0.0004,0.00036602336633264064,match,results/local/tce_paper/freq/GDELT_DCLEAN_s0_valid.json|results/local/tce_paper/freq/GDELT_DCLEAN_s0_test.json|results/local/tce_paper/freq/GDELT_DCLEAN_s1_valid.json|results/local/tce_paper/freq/GDELT_DCLEAN_s1_test.json|results/local/tce_paper/freq/GDELT_DCLEAN_s2_valid.json|results/local/tce_paper/freq/GDELT_DCLEAN_s2_test.json
+3,GDELT_PUB,TeRDy,Queries,683922,683922.0,match,results/local/gfull_s0_test_ranks.npz|results/local/gfull_s1_test_ranks.npz|results/local/gfull_s2_test_ranks.npz
+3,GDELT_PUB,TeRDy,Backbone,0.4661,0.46614149515180836,match,results/local/gfull_s0_test_ranks.npz|results/local/gfull_s1_test_ranks.npz|results/local/gfull_s2_test_ranks.npz
+3,GDELT_PUB,TeRDy,+CP,0.4812,0.4811511333190382,match,results/local/gfull_s0_test_ranks.npz|results/local/gfull_s1_test_ranks.npz|results/local/gfull_s2_test_ranks.npz
+3,GDELT_PUB,TeRDy,+DR,0.5475,0.5474790256857485,match,results/local/gfull_s0_test_ranks.npz|results/local/gfull_s1_test_ranks.npz|results/local/gfull_s2_test_ranks.npz
+3,GDELT_PUB,TeRDy,DSR,0.5585,0.5584727245249068,match,results/local/gfull_s0_test_ranks.npz|results/local/gfull_s1_test_ranks.npz|results/local/gfull_s2_test_ranks.npz
+3,GDELT_PUB,TeRDy,Retrieval only,0.5484,0.5483631802001111,match,results/local/gfull_s0_test_ranks.npz|results/local/gfull_s1_test_ranks.npz|results/local/gfull_s2_test_ranks.npz
+2,GDELT_PUB,TeRDy,MRR,0.558,0.5584727245249068,match,results/local/gfull_s0_test_ranks.npz|results/local/gfull_s1_test_ranks.npz|results/local/gfull_s2_test_ranks.npz
+2,GDELT_PUB,TeRDy,H@1,0.480,0.48000795412342345,match,results/local/gfull_s0_test_ranks.npz|results/local/gfull_s1_test_ranks.npz|results/local/gfull_s2_test_ranks.npz
+2,GDELT_PUB,TeRDy,H@3,0.596,0.5957731047302665,match,results/local/gfull_s0_test_ranks.npz|results/local/gfull_s1_test_ranks.npz|results/local/gfull_s2_test_ranks.npz
+2,GDELT_PUB,TeRDy,H@10,0.702,0.7020795743764152,match,results/local/gfull_s0_test_ranks.npz|results/local/gfull_s1_test_ranks.npz|results/local/gfull_s2_test_ranks.npz
+3,GDELT_PUB,TCompoundE,Queries,683922,683922.0,match,results/local/tce_paper/GDELT_PUB_s0_test_ranks.npz|results/local/tce_paper/GDELT_PUB_s1_test_ranks.npz|results/local/tce_paper/GDELT_PUB_s2_test_ranks.npz
+3,GDELT_PUB,TCompoundE,Backbone,0.4333,0.43328643986410414,match,results/local/tce_paper/GDELT_PUB_s0_test_ranks.npz|results/local/tce_paper/GDELT_PUB_s1_test_ranks.npz|results/local/tce_paper/GDELT_PUB_s2_test_ranks.npz
+3,GDELT_PUB,TCompoundE,+CP,0.4456,0.4455861984122551,match,results/local/tce_paper/GDELT_PUB_s0_test_ranks.npz|results/local/tce_paper/GDELT_PUB_s1_test_ranks.npz|results/local/tce_paper/GDELT_PUB_s2_test_ranks.npz
+3,GDELT_PUB,TCompoundE,+DR,0.5492,0.5492084228472923,match,results/local/tce_paper/GDELT_PUB_s0_test_ranks.npz|results/local/tce_paper/GDELT_PUB_s1_test_ranks.npz|results/local/tce_paper/GDELT_PUB_s2_test_ranks.npz
+3,GDELT_PUB,TCompoundE,DSR,0.5563,0.5563419832035845,match,results/local/tce_paper/GDELT_PUB_s0_test_ranks.npz|results/local/tce_paper/GDELT_PUB_s1_test_ranks.npz|results/local/tce_paper/GDELT_PUB_s2_test_ranks.npz
+3,GDELT_PUB,TCompoundE,Retrieval only,0.5513,0.551276991453934,match,results/local/tce_paper/GDELT_PUB_s0_test_ranks.npz|results/local/tce_paper/GDELT_PUB_s1_test_ranks.npz|results/local/tce_paper/GDELT_PUB_s2_test_ranks.npz
